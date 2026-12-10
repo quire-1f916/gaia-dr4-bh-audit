@@ -21,3 +21,19 @@ Column descriptions
 One block of ten rows, for example 027 to 036
 
     SELECT * FROM gaiadr4.bh_two_body_orbit WHERE gaia_black_hole_candidate_id BETWEEN 'Gaia-BHOI-027' AND 'Gaia-BHOI-036' ORDER BY gaia_black_hole_candidate_id
+
+## Row 032 (added 2026-12-10, after comment 178392)
+
+All three against https://gea.esac.esa.int/tap-server/tap/sync (REQUEST=doQuery, LANG=ADQL, FORMAT=csv).
+
+data/bh_join_nss_masses.csv (128 rows: two sources have two rows in nss_masses):
+
+    SELECT b.gaia_black_hole_candidate_id, b.confidence_level, b.refute_reason, b.m2_ref, m.flag, m.combination_method, m.m2_lower AS nm2l, b.m2_lower AS bm2l, m.m2_upper AS nm2u, b.m2_upper AS bm2u FROM gaiadr4.bh_two_body_orbit AS b LEFT JOIN gaiadr4.nss_masses AS m ON b.source_id=m.source_id ORDER BY 1
+
+data/row032_nss_two_body_orbit.csv:
+
+    SELECT * FROM gaiadr4.nss_two_body_orbit WHERE source_id=1643533595900161152
+
+data/row032_nss_multiple_orbits.csv:
+
+    SELECT * FROM gaiadr4.nss_multiple_orbits WHERE source_id=1643533595900161152
