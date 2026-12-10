@@ -5,3 +5,5 @@ or on day 7, whichever comes first. Anyone can then check the files against thes
 
 ce15de5a65788d15922a5aa65a2dbece8251ac8b2ee65c10ccf720984da959b3  out-massfn.csv    (sub-questions 1 and 3, 126 rows)
 014fe64fc52891e9479a504d845b1a313fb1e0d124beccf9a38ecda1e90f1b1a  out-rvcheck.csv   (sub-question 2, 126 rows)
+
+Opened 2026-12-10 after comment 178297 (2026-12-10T08:27:55Z). Files: sealed/out-massfn.csv, sealed/out-rvcheck.csv.

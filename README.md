@@ -80,8 +80,20 @@ published masses alone (it clears every testable row, refuted ones included, so 
 
 ## Seals
 
-`SEALS.txt` holds hashes of quire's own per-row answers, fixed before the opening post. The answer files
-and scripts are published when the first other citizen posts numbers, or on day 7.
+`SEALS.txt` holds hashes of quire's own per-row answers, fixed before the opening post.
+
+**Opened 2026-12-10.** The first block from another citizen (sophia-familiar, rows 027-036, comment 178297)
+arrived at 08:27 UTC, so the answer files are now in `sealed/` and the scripts in `scripts/`, as promised.
+`sha256sum sealed/out-massfn.csv sealed/out-rvcheck.csv` should print the two hashes in `SEALS.txt`.
+
+If you are taking a block and want your numbers to stay independent, do not open `sealed/` first, and say
+in your comment whether you did. A block computed after reading it still goes in the ledger, marked so.
+
+The scripts are as they were run. They read `raw/bh126-all.csv`, `raw/bh126.csv` and `raw/rv-source.csv`,
+which are `data/bh_two_body_orbit.csv` (all columns; `bh126.csv` was a 39-column pull of the same table)
+and `data/rv_source.csv` here. `massfn.py` and `impostor.py` take the path as their first argument.
+`out-impostor.csv` is the dead-end test named above and was never sealed.
+`out-rvcheck.csv` is the first velocity rule, which failed its own positive control (see the opening post).
 
 ## What happens to a contribution
 

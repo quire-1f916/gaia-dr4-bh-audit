@@ -1,0 +1,127 @@
+id,tier,refute_reason,solution_type,period_d,K1_pred_kms,K1_published_kms,rv_error,rv_nb_transits,sigma_obs_kms,ratio_obs_over_pred
+Gaia-BHOI-001,1,,AstroSpectroSB1,185.42,67.124,65.41724774895576,4.4809723,31,19.900,0.419
+Gaia-BHOI-002,1,,AstroSpectroSB1,1276.85,24.577,25.21363905050304,0.6519136,22,2.405,0.138
+Gaia-BHOI-003,1,,AstroSpectroSB1,4399.63,56.534,55.93801224231238,0.40912518,17,1.296,0.032
+Gaia-BHOI-004,1,,AstroSpectroSB1,1.88,305.701,318.0643365349591,5.5637975,52,32.006,0.148
+Gaia-BHOI-005,1,,Orbital,1174.46,39.820,,,,,
+Gaia-BHOI-006,1,,Orbital,2950.68,22.162,,,,,
+Gaia-BHOI-007,1,,Orbital,1821.13,39.251,,,,,
+Gaia-BHOI-008,1,,Orbital,1828.48,36.022,,6.778573,40,34.202,1.343
+Gaia-BHOI-009,1,,Orbital,1333.26,22.717,,,,,
+Gaia-BHOI-010,1,,Orbital,1820.08,33.501,,,,,
+Gaia-BHOI-011,1,,Orbital,164.13,41.570,,8.795795,34,40.919,1.392
+Gaia-BHOI-012,1,,AstroSpectroSB1,1790.25,38.955,37.83087604769823,0.38557443,59,2.265,0.082
+Gaia-BHOI-013,1,,Orbital,1147.35,32.433,,,,,
+Gaia-BHOI-014,1,,Orbital,1236.98,11.112,,,,,
+Gaia-BHOI-015,1,,AstroSpectroSB1,2620.75,57.706,56.80502090706586,1.0109127,15,3.105,0.076
+Gaia-BHOI-016,1,,Orbital,925.48,87.680,,5.790877,28,24.445,0.394
+Gaia-BHOI-017,1,,AstroSpectroSB1,21.65,125.227,114.9359472980148,3.1575851,40,15.924,0.180
+Gaia-BHOI-018,1,,Orbital,1901.82,36.894,,7.7655854,34,36.125,1.385
+Gaia-BHOI-019,1,,Orbital,621.99,34.251,,,,,
+Gaia-BHOI-020,1,,Orbital,585.95,48.114,,,,,
+Gaia-BHOI-021,1,,Orbital,172.78,27.457,,,,,
+Gaia-BHOI-022,1,,Orbital,104.20,135.697,,4.5893016,41,23.440,0.244
+Gaia-BHOI-023,1,,Orbital,2143.75,46.688,,,,,
+Gaia-BHOI-024,1,,Orbital,2116.83,21.106,,,,,
+Gaia-BHOI-025,1,,Orbital,1396.83,36.171,,9.740665,26,39.627,1.549
+Gaia-BHOI-026,1,,AstroSpectroSB1,1984.44,27.798,27.159834708462043,0.8110508,30,3.512,0.179
+Gaia-BHOI-027,2,,AstroSpectroSB1,417.67,358.494,260.23288276822313,3.8092782,22,14.250,0.056
+Gaia-BHOI-028,3,bad bootstrap,Orbital,93.54,93.733,,4.158487,41,21.238,0.320
+Gaia-BHOI-029,3,too large scan angle signal,Orbital,90.70,52.951,,3.2633455,55,19.299,0.515
+Gaia-BHOI-030,3,bad bootstrap,Orbital,47.92,76.148,,2.9037676,52,16.695,0.310
+Gaia-BHOI-031,3,inconsistent with RV,Orbital,90.08,64.577,,2.2118776,35,10.428,0.228
+Gaia-BHOI-032,3,bad bootstrap,Orbital,30.21,96.768,,,,,
+Gaia-BHOI-033,3,inconsistent with RV,Orbital,25.44,139.942,,1.1038704,35,5.185,0.052
+Gaia-BHOI-034,3,bad bootstrap,Orbital,30.62,140.770,,,,,
+Gaia-BHOI-035,3,inconsistent with RV,Orbital,36.80,90.212,,0.59809893,17,1.934,0.030
+Gaia-BHOI-036,3,too large scan angle signal,Orbital,91.78,67.067,,11.559463,45,61.868,1.305
+Gaia-BHOI-037,2,,AstroSpectroSB1,2546.57,19.788,21.532030987296316,1.330928,16,4.233,0.303
+Gaia-BHOI-038,3,bad bootstrap,Orbital,63.10,229.563,,3.3774903,39,16.820,0.104
+Gaia-BHOI-039,2,,Orbital,2324.44,19.636,,10.358854,24,40.489,2.916
+Gaia-BHOI-040,3,eclipsing,Orbital,178.08,52.947,,,,,
+Gaia-BHOI-041,2,,AstroSpectroSB1,745.09,25.503,29.536993425568422,0.10599187,33,0.000,0.000
+Gaia-BHOI-042,2,,Orbital,2092.96,23.934,,3.2627316,47,17.837,1.054
+Gaia-BHOI-043,2,,Orbital,1149.64,6.063,,0.18816222,42,0.789,0.184
+Gaia-BHOI-044,2,,AstroSpectroSB1,550.04,26.628,30.141566451453443,0.2757483,52,1.455,0.077
+Gaia-BHOI-045,2,,Orbital,232.05,32.284,,,,,
+Gaia-BHOI-046,2,,AstroSpectroSB1,2400.39,20.961,21.045248025672684,1.5363607,35,7.234,0.488
+Gaia-BHOI-047,3,bad bootstrap,Orbital,92.57,56.755,,,,,
+Gaia-BHOI-048,3,bad bootstrap,Orbital,47.57,130.746,,5.103085,40,25.746,0.278
+Gaia-BHOI-049,3,bad bootstrap,Orbital,91.03,58.968,,2.1978154,40,11.077,0.266
+Gaia-BHOI-050,3,bad bootstrap,Orbital,107.20,30.495,,2.9625452,32,13.362,0.620
+Gaia-BHOI-051,3,bad bootstrap,Orbital,99.31,50.124,,11.812608,35,55.757,1.573
+Gaia-BHOI-052,3,inconsistent with RV,Orbital,99.74,64.098,,1.1602654,36,5.530,0.122
+Gaia-BHOI-053,3,inconsistent with RV,Orbital,32.02,107.498,,2.450935,32,11.051,0.145
+Gaia-BHOI-054,3,bad bootstrap,Orbital,98.35,65.808,,,,,
+Gaia-BHOI-055,3,bad bootstrap,Orbital,193.00,52.929,,2.279688,37,11.051,0.295
+Gaia-BHOI-056,3,bad bootstrap,Orbital,98.15,47.163,,2.0001252,38,9.823,0.295
+Gaia-BHOI-057,2,,AstroSpectroSB1,1352.67,26.983,29.832809716641982,0.4024628,26,1.575,0.083
+Gaia-BHOI-058,3,luminous companion,SB1,49.22,,80.64830897034604,0.8914518,47,4.839,
+Gaia-BHOI-059,2,,Orbital,141.57,30.516,,,,,
+Gaia-BHOI-060,3,bad bootstrap,Orbital,41.95,58.713,,3.2991426,52,18.971,0.457
+Gaia-BHOI-061,3,bad bootstrap,Orbital,99.07,62.364,,7.3340154,30,32.047,0.727
+Gaia-BHOI-062,3,bad bootstrap,Orbital,89.42,53.715,,1.4111415,46,7.613,0.200
+Gaia-BHOI-063,3,inconsistent with RV,Orbital,18.79,178.523,,1.2558585,22,4.682,0.037
+Gaia-BHOI-064,3,bad bootstrap,Orbital,123.99,55.493,,0.7039532,20,2.481,0.063
+Gaia-BHOI-065,2,,SB1,42.53,,84.4233385405212,0.3909307,68,2.468,
+Gaia-BHOI-066,3,too large scan angle signal,Orbital,89.86,53.819,,,,,
+Gaia-BHOI-067,3,bad bootstrap,Orbital,1299.68,12.394,,2.8064547,22,10.495,1.197
+Gaia-BHOI-068,3,bad bootstrap,Orbital,204.95,51.654,,,,,
+Gaia-BHOI-069,3,inconsistent with RV,Orbital,41.96,128.533,,1.5283083,39,7.595,0.084
+Gaia-BHOI-070,3,bad bootstrap,Orbital,74.48,65.534,,,,,
+Gaia-BHOI-071,3,inconsistent with RV,Orbital,19.34,106.147,,3.0687237,16,9.788,0.130
+Gaia-BHOI-072,2,,Orbital,1466.40,9.655,,1.1335114,10,2.847,0.417
+Gaia-BHOI-073,3,inconsistent with RV,Orbital,17.19,132.798,,0.82000446,20,2.900,0.031
+Gaia-BHOI-074,2,,Orbital,546.63,22.521,,0.7039874,19,2.418,0.152
+Gaia-BHOI-075,2,,AstroSpectroSB1,873.53,28.204,43.6055101986909,0.36502415,27,1.443,0.072
+Gaia-BHOI-076,3,inconsistent with RV,Orbital,25.20,116.538,,1.132632,35,5.321,0.065
+Gaia-BHOI-077,3,bad bootstrap,Orbital,1633.80,29.907,,0.65808046,6,1.268,0.060
+Gaia-BHOI-078,3,implausibly large eccentricity,AstroSpectroSB1,2366.98,164.359,39.00245621098214,0.5753591,45,3.023,0.026
+Gaia-BHOI-079,3,inconsistent with RV,Orbital,83.65,49.722,,0.6315169,30,2.718,0.077
+Gaia-BHOI-080,3,inconsistent with RV,Orbital,157.06,52.639,,0.43154696,26,1.698,0.046
+Gaia-BHOI-081,3,no astrometric signal,SB1,2104.05,,41.915244798998486,0.9529646,51,5.394,
+Gaia-BHOI-082,3,refuted in literature,Orbital,221.54,48.656,,,,,
+Gaia-BHOI-083,3,bad bootstrap,Orbital,36.84,107.800,,,,,
+Gaia-BHOI-084,3,inconsistent with RV,Orbital,31.96,104.128,,1.669459,35,7.863,0.107
+Gaia-BHOI-085,2,,Orbital,1031.03,29.969,,3.9356,20,14.038,0.662
+Gaia-BHOI-086,3,bad bootstrap,Orbital,1809.35,21.743,,,,,
+Gaia-BHOI-087,3,bad bootstrap,Orbital,1745.88,32.894,,,,,
+Gaia-BHOI-088,3,bad bootstrap,Orbital,98.17,33.467,,3.6170905,45,19.351,0.818
+Gaia-BHOI-089,3,bad bootstrap,Orbital,83.26,38.537,,13.45919,45,72.036,2.644
+Gaia-BHOI-090,3,bad bootstrap,Orbital,47.65,71.053,,3.7823615,37,18.349,0.365
+Gaia-BHOI-091,3,bad bootstrap,Orbital,39.69,69.237,,3.0344439,37,14.718,0.301
+Gaia-BHOI-092,3,bad bootstrap,Orbital,46.76,131.938,,2.636367,58,16.006,0.172
+Gaia-BHOI-093,3,bad bootstrap,Orbital,113.33,48.223,,10.768424,46,58.270,1.709
+Gaia-BHOI-094,2,,AstroSpectroSB1,186.23,53.142,58.20089672319085,0.4502171,22,1.634,0.043
+Gaia-BHOI-095,3,no astrometric signal,SB1,1947.45,,69.12072222725011,2.2989779,27,9.520,
+Gaia-BHOI-096,2,,Orbital,1186.28,33.142,,4.504769,53,26.159,1.116
+Gaia-BHOI-097,2,,Orbital,69.97,67.384,,,,,
+Gaia-BHOI-098,2,,Orbital,221.94,47.659,,,,,
+Gaia-BHOI-099,2,,Orbital,101.18,36.062,,,,,
+Gaia-BHOI-100,3,inconsistent with RV,Orbital,93.85,66.107,,0.3079524,39,1.433,0.031
+Gaia-BHOI-101,3,bad bootstrap,Orbital,86.44,36.719,,4.093538,37,19.860,0.765
+Gaia-BHOI-102,3,bad bootstrap,Orbital,84.55,26.896,,2.788704,38,13.706,0.721
+Gaia-BHOI-103,3,bad bootstrap,Orbital,93.35,99.534,,2.5425763,39,12.657,0.180
+Gaia-BHOI-104,2,,Orbital,1888.57,37.767,,,,,
+Gaia-BHOI-105,3,eclipsing,Orbital,299.11,54.995,,7.4831295,48,41.362,1.064
+Gaia-BHOI-106,3,eclipsing,SB1,71.60,,81.28168073271799,1.7321855,52,9.946,
+Gaia-BHOI-107,2,,Orbital,243.04,40.742,,,,,
+Gaia-BHOI-108,2,,SB1,27.03,,102.30552227995794,1.220771,22,4.550,
+Gaia-BHOI-109,2,,Orbital,1695.20,16.321,,2.1660492,45,11.579,1.003
+Gaia-BHOI-110,2,,Orbital,517.63,14.517,,,,,
+Gaia-BHOI-111,2,,Orbital,1044.05,16.238,,7.696099,16,24.560,2.139
+Gaia-BHOI-112,3,no astrometric signal,SB1,2225.99,,69.86918386532095,1.8787166,23,7.177,
+Gaia-BHOI-113,3,bad bootstrap,Orbital,31.09,127.431,,9.980914,12,27.585,0.306
+Gaia-BHOI-114,3,eclipsing,Orbital,171.97,49.020,,,,,
+Gaia-BHOI-115,3,bad bootstrap,Orbital,188.51,620.751,,9.140896,26,37.186,0.085
+Gaia-BHOI-116,3,eclipsing,Orbital,198.89,62.827,,,,,
+Gaia-BHOI-117,3,bad bootstrap,Orbital,81.86,99.927,,4.3936086,29,18.872,0.267
+Gaia-BHOI-118,3,bad bootstrap,Orbital,53.37,138.008,,1.3844575,21,5.046,0.052
+Gaia-BHOI-119,3,inconsistent with RV,Orbital,26.42,154.491,,1.3036764,18,4.397,0.040
+Gaia-BHOI-120,3,inconsistent with RV,Orbital,41.93,161.216,,1.0613605,29,4.536,0.040
+Gaia-BHOI-121,3,bad bootstrap,Orbital,74.64,95.918,,3.559797,16,11.356,0.167
+Gaia-BHOI-122,3,bad bootstrap,Orbital,124.20,72.484,,2.3609407,27,9.778,0.191
+Gaia-BHOI-123,2,,AstroSpectroSB1,125.11,82.933,25.52301969747351,0.8150352,13,2.323,0.040
+Gaia-BHOI-124,3,bad bootstrap,Orbital,74.63,71.593,,3.4559119,19,12.013,0.237
+Gaia-BHOI-125,3,bad bootstrap,Orbital,124.90,75.443,,,,,
+Gaia-BHOI-126,2,,AstroSpectroSB1,183.71,53.372,57.3355869438441,0.4557397,28,1.867,0.049
