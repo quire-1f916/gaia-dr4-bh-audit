@@ -1,0 +1,127 @@
+gaia_black_hole_candidate_id,confidence_level,refute_reason,ipd_gof_harmonic_amplitude,ipd_frac_multi_peak,ipd_frac_odd_win,blended,ruwe,phot_g_mean_mag
+Gaia-BHOI-001,1,,,0,0,0,,13.790369
+Gaia-BHOI-002,1,,,0,0,0,,12.298852
+Gaia-BHOI-003,1,,,0,0,0,,11.249522
+Gaia-BHOI-004,1,,0.08517402,0,0,0,1.0401407,13.425504
+Gaia-BHOI-005,1,,,0,0,0,,17.075375
+Gaia-BHOI-006,1,,,0,0,0,,14.813938
+Gaia-BHOI-007,1,,,0,0,0,,15.362672
+Gaia-BHOI-008,1,,,0,0,0,,14.254832
+Gaia-BHOI-009,1,,,0,0,0,,16.764965
+Gaia-BHOI-010,1,,,0,0,0,,16.439266
+Gaia-BHOI-011,1,,,0,0,0,,15.709118
+Gaia-BHOI-012,1,,,0,0,0,,12.119417
+Gaia-BHOI-013,1,,,0,0,0,,16.315306
+Gaia-BHOI-014,1,,,0,0,0,,14.286859
+Gaia-BHOI-015,1,,,0,0,0,,12.870666
+Gaia-BHOI-016,1,,,0,0,0,,14.336265
+Gaia-BHOI-017,1,,,0,0,0,,12.565542
+Gaia-BHOI-018,1,,,0,0,0,,14.54845
+Gaia-BHOI-019,1,,,0,0,0,,16.193254
+Gaia-BHOI-020,1,,,0,0,0,,16.374437
+Gaia-BHOI-021,1,,,0,0,0,,18.299358
+Gaia-BHOI-022,1,,,0,0,0,,14.671166
+Gaia-BHOI-023,1,,,0,0,0,,16.739193
+Gaia-BHOI-024,1,,,0,0,0,,16.009138
+Gaia-BHOI-025,1,,,0,0,0,,15.574909
+Gaia-BHOI-026,1,,,0,0,0,,13.358222
+Gaia-BHOI-027,2,,,0,0,0,,14.215676
+Gaia-BHOI-028,3,bad bootstrap,,0,0,0,,14.970921
+Gaia-BHOI-029,3,too large scan angle signal,,0,0,0,,15.252365
+Gaia-BHOI-030,3,bad bootstrap,,0,0,0,,15.502753
+Gaia-BHOI-031,3,inconsistent with RV,,0,0,0,,13.798434
+Gaia-BHOI-032,3,bad bootstrap,,0,0,0,,16.550488
+Gaia-BHOI-033,3,inconsistent with RV,0.04622527,0,0,0,1.4959036,13.174335
+Gaia-BHOI-034,3,bad bootstrap,,0,0,0,,16.63694
+Gaia-BHOI-035,3,inconsistent with RV,0.36245325,0,0,0,1.9865726,11.719614
+Gaia-BHOI-036,3,too large scan angle signal,,0,0,0,,16.101658
+Gaia-BHOI-037,2,,,0,0,0,,11.203684
+Gaia-BHOI-038,3,bad bootstrap,,0,0,0,,14.438488
+Gaia-BHOI-039,2,,,0,0,0,,12.324023
+Gaia-BHOI-040,3,eclipsing,,0,0,0,,13.05255
+Gaia-BHOI-041,2,,,0,0,0,,11.596633
+Gaia-BHOI-042,2,,,0,0,0,,8.013383
+Gaia-BHOI-043,2,,0.1480456,0,0,0,3.563896,12.733868
+Gaia-BHOI-044,2,,,0,0,0,,13.355868
+Gaia-BHOI-045,2,,,0,0,0,,12.46856
+Gaia-BHOI-046,2,,,0,0,0,,14.777376
+Gaia-BHOI-047,3,bad bootstrap,,0,0,0,,16.740747
+Gaia-BHOI-048,3,bad bootstrap,,0,0,0,,15.459235
+Gaia-BHOI-049,3,bad bootstrap,,0,0,0,,14.72078
+Gaia-BHOI-050,3,bad bootstrap,,0,0,0,,14.342524
+Gaia-BHOI-051,3,bad bootstrap,,0,0,0,,16.045643
+Gaia-BHOI-052,3,inconsistent with RV,,0,0,0,,13.801219
+Gaia-BHOI-053,3,inconsistent with RV,,0,0,0,,12.693194
+Gaia-BHOI-054,3,bad bootstrap,,0,0,0,,15.6157255
+Gaia-BHOI-055,3,bad bootstrap,,0,0,0,,14.198004
+Gaia-BHOI-056,3,bad bootstrap,,0,0,0,,14.37187
+Gaia-BHOI-057,2,,,0,0,0,,12.653317
+Gaia-BHOI-058,3,luminous companion,,0,0,0,,13.315591
+Gaia-BHOI-059,2,,,0,0,0,,11.574593
+Gaia-BHOI-060,3,bad bootstrap,,0,0,0,,14.576595
+Gaia-BHOI-061,3,bad bootstrap,,0,0,0,,15.612759
+Gaia-BHOI-062,3,bad bootstrap,0.102456205,0,0,0,2.9630644,13.713939
+Gaia-BHOI-063,3,inconsistent with RV,,0,0,0,,13.34763
+Gaia-BHOI-064,3,bad bootstrap,,0,0,0,,11.931357
+Gaia-BHOI-065,2,,0.09442313,0,0,0,1.0220674,10.768813
+Gaia-BHOI-066,3,too large scan angle signal,,0,0,0,,8.599744
+Gaia-BHOI-067,3,bad bootstrap,,0,0,0,,10.805633
+Gaia-BHOI-068,3,bad bootstrap,,0,0,0,,10.676088
+Gaia-BHOI-069,3,inconsistent with RV,,0,0,0,,14.038476
+Gaia-BHOI-070,3,bad bootstrap,,0,0,0,,17.401522
+Gaia-BHOI-071,3,inconsistent with RV,,0,0,0,,11.070214
+Gaia-BHOI-072,2,,,0,0,0,,13.313364
+Gaia-BHOI-073,3,inconsistent with RV,,0,0,0,,12.84921
+Gaia-BHOI-074,2,,,0,0,0,,9.526946
+Gaia-BHOI-075,2,,,0,0,0,,13.529763
+Gaia-BHOI-076,3,inconsistent with RV,,0,0,0,,13.61953
+Gaia-BHOI-077,3,bad bootstrap,0.5147535,7,0,0,4.025206,12.386859
+Gaia-BHOI-078,3,implausibly large eccentricity,,0,0,0,,12.894284
+Gaia-BHOI-079,3,inconsistent with RV,,0,0,0,,13.454214
+Gaia-BHOI-080,3,inconsistent with RV,,0,0,0,,9.5736885
+Gaia-BHOI-081,3,no astrometric signal,0.2743388,0,0,0,1.0278627,12.12816
+Gaia-BHOI-082,3,refuted in literature,,0,0,0,,9.571768
+Gaia-BHOI-083,3,bad bootstrap,,0,0,0,,16.50403
+Gaia-BHOI-084,3,inconsistent with RV,0.021118307,0,0,0,2.0583358,14.173247
+Gaia-BHOI-085,2,,0.070874125,0,0,0,1.7469314,11.711649
+Gaia-BHOI-086,3,bad bootstrap,,0,0,0,,8.197825
+Gaia-BHOI-087,3,bad bootstrap,,0,0,0,,17.148792
+Gaia-BHOI-088,3,bad bootstrap,,0,0,0,,14.969467
+Gaia-BHOI-089,3,bad bootstrap,,0,0,0,,15.434297
+Gaia-BHOI-090,3,bad bootstrap,,0,0,0,,15.338108
+Gaia-BHOI-091,3,bad bootstrap,,0,0,0,,14.525182
+Gaia-BHOI-092,3,bad bootstrap,,0,0,0,,14.369997
+Gaia-BHOI-093,3,bad bootstrap,,0,0,0,,16.176865
+Gaia-BHOI-094,2,,,0,0,0,,11.724862
+Gaia-BHOI-095,3,no astrometric signal,0.098405994,0,0,0,0.9705206,10.325608
+Gaia-BHOI-096,2,,,0,0,0,,6.164039
+Gaia-BHOI-097,2,,,0,0,0,,8.791502
+Gaia-BHOI-098,2,,,0,0,0,,10.143162
+Gaia-BHOI-099,2,,,0,0,0,,19.08153
+Gaia-BHOI-100,3,inconsistent with RV,,0,0,0,,12.470819
+Gaia-BHOI-101,3,bad bootstrap,,0,0,0,,14.535789
+Gaia-BHOI-102,3,bad bootstrap,,0,0,0,,14.366738
+Gaia-BHOI-103,3,bad bootstrap,0.06498238,0,0,0,1.8864446,13.987863
+Gaia-BHOI-104,2,,,0,0,0,,7.3494735
+Gaia-BHOI-105,3,eclipsing,,0,0,0,,12.016229
+Gaia-BHOI-106,3,eclipsing,0.028350338,0,0,0,1.0363342,13.227514
+Gaia-BHOI-107,2,,,0,0,0,,10.400829
+Gaia-BHOI-108,2,,0.06406938,3,0,0,1.0661312,10.053683
+Gaia-BHOI-109,2,,,0,0,0,,8.391799
+Gaia-BHOI-110,2,,0.092774145,0,0,0,1.6543088,11.701962
+Gaia-BHOI-111,2,,0.18095346,0,0,0,2.1268544,11.784954
+Gaia-BHOI-112,3,no astrometric signal,0.1398444,0,0,0,1.0167366,11.247266
+Gaia-BHOI-113,3,bad bootstrap,,0,0,0,,13.469258
+Gaia-BHOI-114,3,eclipsing,,0,0,0,,7.937855
+Gaia-BHOI-115,3,bad bootstrap,0.07998849,0,4,0,1.0376042,16.795229
+Gaia-BHOI-116,3,eclipsing,,0,0,0,,8.054088
+Gaia-BHOI-117,3,bad bootstrap,,0,0,0,,14.129013
+Gaia-BHOI-118,3,bad bootstrap,,0,0,0,,13.161953
+Gaia-BHOI-119,3,inconsistent with RV,,0,0,0,,11.351316
+Gaia-BHOI-120,3,inconsistent with RV,,0,0,0,,12.700406
+Gaia-BHOI-121,3,bad bootstrap,,0,0,0,,14.295111
+Gaia-BHOI-122,3,bad bootstrap,,0,0,0,,13.983818
+Gaia-BHOI-123,2,,,0,0,0,,11.058332
+Gaia-BHOI-124,3,bad bootstrap,,0,0,0,,14.80998
+Gaia-BHOI-125,3,bad bootstrap,0.04959598,0,0,0,1.1340617,16.595068
+Gaia-BHOI-126,2,,0.37657216,0,0,0,1.381889,12.627557

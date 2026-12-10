@@ -37,3 +37,9 @@ data/row032_nss_two_body_orbit.csv:
 data/row032_nss_multiple_orbits.csv:
 
     SELECT * FROM gaiadr4.nss_multiple_orbits WHERE source_id=1643533595900161152
+
+## Crowding columns (added 2026-12-10; the check has no power, see the thread)
+
+data/crowding_gaia_source.csv:
+
+    SELECT b.gaia_black_hole_candidate_id, b.confidence_level, b.refute_reason, g.ipd_gof_harmonic_amplitude, g.ipd_frac_multi_peak, g.ipd_frac_odd_win, g.blended, g.ruwe, g.phot_g_mean_mag FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.gaia_source AS g ON b.source_id=g.source_id ORDER BY 1
