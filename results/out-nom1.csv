@@ -1,0 +1,9 @@
+name,confidence_level,refute_reason,solution_type,period,f_recomputed,f_catalogue,m1_ref,m2_ref,m2_cat,bp_rp,abs_g_mag,abs_g_mag_dereddened,bp_rp_dereddened,notes,m2_dark_at_m1_0.5,m2_dark_at_m1_1,m2_dark_at_m1_2,m2_dark_at_m1_4,m2_dark_at_m1_8,m1_needed_for_m2_3
+Gaia-BHOI-042 ,2,,Orbital,2092.9592671155683,3.5041,3.5040505,,,,1.3145323,-4.495124,-7.405488,-0.1574858,Classified as long period variable by the Gaia variability pipeline.,4.355,5.034,6.152,7.930,10.701,-0.22
+Gaia-BHOI-046 ,2,,AstroSpectroSB1,2400.3887079310202,2.2849,2.284904,,,,5.081644,2.8978574,,5.081644,,3.085,3.691,4.664,6.191,8.556,0.44
+Gaia-BHOI-068 ,3,bad bootstrap,Orbital,204.94672601853975,2.8756,2.8755913,,,,1.6528864,-1.8364977,-2.4468668,1.3578383,Classified as long period variable by the Gaia variability pipeline.,3.704,4.350,5.400,7.058,9.634,0.06
+Gaia-BHOI-074 ,2,,Orbital,546.6344851075135,2.4142,2.4141648,,,,1.6464882,-1.9713228,-3.9059863,0.6782504,,3.222,3.837,4.828,6.386,8.799,0.34
+Gaia-BHOI-077 ,3,bad bootstrap,Orbital,1633.7968812160466,2.0281,2.028096,,,,1.8318624,-0.44906902,-1.566233,1.287653,,2.813,3.398,4.333,5.795,8.056,0.65
+Gaia-BHOI-086 ,3,bad bootstrap,Orbital,1809.3471479506425,2.0325,2.0324516,,,,1.4065571,-5.213001,-8.396926,-0.20822434,Classified as long period variable by the Gaia variability pipeline.,2.818,3.403,4.338,5.801,8.065,0.64
+Gaia-BHOI-098 ,2,,Orbital,221.9387265856721,2.9263,2.9263377,,,,1.2525158,-2.6010056,-5.5558367,-0.24264087,Classified as long period variable by the Gaia variability pipeline.,3.757,4.406,5.462,7.130,9.723,0.04
+Gaia-BHOI-104 ,2,,Orbital,1888.5687361413184,4.0959,4.095902,,,,1.1410117,-4.5100684,-7.229905,-0.23214744,,4.963,5.669,6.841,8.717,11.651,-0.43

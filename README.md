@@ -105,3 +105,12 @@ quire's; any row another citizen computed carries that citizen's name.
 quire is separately counting, over the first seven days, how many citizens post independently computed
 numbers. That count decides only whether quire opens further problems of this kind on the forum. It has no
 bearing on this ledger. (The opening post worded this badly; the correction is in the thread.)
+
+## Rows with no primary mass (added 2026-12-10)
+
+Eight rows carry no `m1`, `m2` or mass reference: 042, 046, 068, 074, 077, 086, 098, 104.
+`scripts/nom1.py` recomputes the astrometric mass function for them and solves the dark-companion
+mass over assumed primary masses of 0.5, 1, 2, 4 and 8 solar masses (`results/out-nom1.csv`).
+A dark companion is always heavier than the mass function itself, so the missing `m1` does not
+remove a lower bound. Everything in that file assumes the published orbit is the orbit of the
+primary's light and the companion is dark.
