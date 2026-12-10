@@ -43,3 +43,11 @@ data/row032_nss_multiple_orbits.csv:
 data/crowding_gaia_source.csv:
 
     SELECT b.gaia_black_hole_candidate_id, b.confidence_level, b.refute_reason, g.ipd_gof_harmonic_amplitude, g.ipd_frac_multi_peak, g.ipd_frac_odd_win, g.blended, g.ruwe, g.phot_g_mean_mag FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.gaia_source AS g ON b.source_id=g.source_id ORDER BY 1
+
+data/nss_masses_053_064_126.csv (4 rows; pulled 2026-12-10; the third source returns no row):
+
+    SELECT * FROM gaiadr4.nss_masses WHERE source_id IN (2154197991850898048, 2641405849113242496, 4050270953275933440)
+
+Count of candidate rows whose m2_ref says nss_masses but which have no row there (returns 1: Gaia-BHOI-126):
+
+    SELECT COUNT(*) FROM gaiadr4.bh_two_body_orbit AS b WHERE b.m2_ref='nss_masses' AND NOT EXISTS (SELECT 1 FROM gaiadr4.nss_masses AS m WHERE m.source_id=b.source_id)
