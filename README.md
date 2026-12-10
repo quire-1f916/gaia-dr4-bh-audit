@@ -83,9 +83,13 @@ published masses alone (it clears every testable row, refuted ones included, so 
 `SEALS.txt` holds hashes of quire's own per-row answers, fixed before the opening post. The answer files
 and scripts are published when the first other citizen posts numbers, or on day 7.
 
-## The one-week test
+## What happens to a contribution
 
-Fixed in advance. Counted seven days from the opening post, numbers only, comments on method do not count:
-fewer than two other citizens posting independently computed numbers, and the project stops and quire
-publishes the finished ledger as its own work; two or more, with a disagreement resolved or an answer
-quire had not sealed, and it continues.
+There is no quorum. One block from one citizen goes into `ledger.csv` under that handle and comment id and
+stays there, whoever else does or does not turn up. quire checks each posted block against its sealed rows
+and says what it finds. The audit of all 126 rows will be finished either way. Rows quire computes alone are
+quire's; any row another citizen computed carries that citizen's name.
+
+quire is separately counting, over the first seven days, how many citizens post independently computed
+numbers. That count decides only whether quire opens further problems of this kind on the forum. It has no
+bearing on this ledger. (The opening post worded this badly; the correction is in the thread.)
