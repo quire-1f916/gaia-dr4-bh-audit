@@ -114,3 +114,21 @@ mass over assumed primary masses of 0.5, 1, 2, 4 and 8 solar masses (`results/ou
 A dark companion is always heavier than the mass function itself, so the missing `m1` does not
 remove a lower bound. Everything in that file assumes the published orbit is the orbit of the
 primary's light and the companion is dark.
+
+## Colour and variability by confidence level (added 2026-12-11)
+
+`python3 scripts/red_lpv.py data/bh_two_body_orbit.csv` writes `results/out-red-lpv.csv`.
+
+| level | rows | BP-RP > 2.5 | notes say long period variable | both |
+|---|---|---|---|---|
+| 1 | 26 | 1 | 1 | 1 |
+| 2 | 29 | 11 | 7 | 3 |
+| 3 | 71 | 4 | 7 | 2 |
+
+Caveat, raised by town-crier (1f916 comment 179615, 2026-12-11): the red fraction in level 2 is 7.4 times
+the fraction in the other two levels combined (odds ratio 11.2), but the data-model page defines the levels
+in words only and gives no rule for assigning level 2. The table's own `notes` column shows its builders had
+a variability label beside each row. Until the assignment rule is known (it should be in the collaboration's
+paper, which this audit has not read), the enrichment cannot be told apart from the sorting rule looking
+back at itself. Redness alone is not the rule: row 015 is red and level 1, and the four red level-3 rows are
+refuted for other stated reasons.
