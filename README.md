@@ -160,3 +160,13 @@ Row 027 was the odd one in the list above: a sun-like primary, a mass-function l
 - The orbit is the weakest kind in the table: eccentricity 0.9895 (the other two rows above 0.95, 078 and 115, are level 3 and refuted, one for "implausibly large eccentricity"), significance 5.35 (level-1 minimum 7.17), and a 19% error on the semi-major axis (level-1 maximum 14%).
 
 Correction to the per-row ledger's reading: `dark_m2_2sigma` there is computed from the astrometric mass function, which is why 027 showed no flag. For rows whose catalogue mass comes from the spectroscopic side, that column is not the catalogue's own bound. Row 027 is the only level-1 or level-2 row where the catalogue's `m2_lower` is below its `mass_function_astro_lower`.
+
+## Rows 059, 096 and 104 (added 2026-12-12)
+
+These were the other three level-2 rows with a mass-function lower bound above the level-1 minimum. Read from the table (`scripts/rows_059_096_104.py`, `results/out-rows-059-096-104.txt`):
+
+- All three are brighter in absolute magnitude than every level-1 row (0.23, -6.24 and -4.51 against a level-1 brightest of 0.71).
+- 059 and 096 have primaries heavier than every level-1 primary (3.9 and 33 solar masses against a level-1 maximum of 2.2). 096 has no companion mass value, only bounds.
+- 104 has no primary mass at all, and so no companion mass. Five level-2 rows lack a primary mass; no level-1 row does.
+
+So they fit the reading above (level 2 is where the answer leans on a bright, heavy primary) and are not exceptions to it. Taking three columns together, 28 of the 29 level-2 rows fall outside the level-1 range on at least one of: mass-function lower bound, primary mass, absolute magnitude. The one that does not is 027, explained in the section above. The three thresholds are the level-1 extremes, so level 1 passes by construction; this describes the table and is not a tested rule.

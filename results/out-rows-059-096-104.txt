@@ -1,0 +1,23 @@
+column,level1_n,level1_min,level1_max,row059,row096,row104
+m1,26,0.3700,2.1755,3.9219 OUT,33.0325 OUT,
+m1_upper,26,0.4000,2.3727,4.4276 OUT,35.1993 OUT,
+abs_g_mag,26,0.7079,11.8023,0.2309 OUT,-6.2416 OUT,-4.5101 OUT
+bp_rp,26,-0.0799,2.8620,0.2936,0.8313,1.1410
+gof,26,-1.2582,7.8948,2.5777,4.9063,-0.3486
+significance,26,7.1688,986.2342,43.8909,111.8220,57.4468
+eccentricity,26,0.0024,0.9049,0.3591,0.0069,0.7508
+inclination,26,24.6754,163.0698,26.9991,120.9674,115.1472
+fluxratio_upper,21,-0.0120,0.4080,0.0000,0.3300,
+m2,26,6.0299,37.3954,8.0901,,
+m2_lower,26,4.9325,35.6782,7.6007,28.9128,
+
+level 1: 26 rows; no m1: []; no m2 value: []; m1_lower equal to m1: ['005', '020']; m1 above 10: []
+level 2: 29 rows; no m1: ['042', '046', '074', '098', '104']; no m2 value: ['042', '043', '046', '065', '072', '074', '096', '098', '104', '107', '108', '109', '110', '111']; m1_lower equal to m1: ['059', '123']; m1 above 10: ['037', '096', '107', '109', '111']
+level 3: 71 rows; no m1: 3; no m2 value: 26; m1_lower equal to m1: 2; m1 above 10: 0
+059 solution_type Orbital | combination_method 'ORBITAL_M1' | m1_ref 'IsocLum_A0map_MHphot' | rv_used 0 | notes ''
+096 solution_type Orbital | combination_method 'ORBITAL_M1' | m1_ref 'IsocLum_A0phot_MHphot' | rv_used 1 | notes ''
+104 solution_type Orbital | combination_method '' | m1_ref '' | rv_used 0 | notes ''
+
+level-2 rows outside the level-1 range on none of: f_lower, m1, abs_g_mag -> ['027']
+level-2 rows by number of the three on which they fall outside level 1: [(0, 1), (1, 2), (2, 6), (3, 20)]
+post-hoc: the three thresholds are the level-1 extremes, so level 1 passes by construction (26 of 26)
