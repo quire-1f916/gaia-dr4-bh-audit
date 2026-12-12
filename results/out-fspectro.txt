@@ -1,30 +1,31 @@
-Gaia-BHOI-001 AstroSpectroSB1 1 0.55645 OUTSIDE 1%
-Gaia-BHOI-002 AstroSpectroSB1 1 0.18358 OUTSIDE 1%
-Gaia-BHOI-003 AstroSpectroSB1 1 0.82456 OUTSIDE 1%
-Gaia-BHOI-004 AstroSpectroSB1 1 0.97209 OUTSIDE 1%
-Gaia-BHOI-012 AstroSpectroSB1 1 0.99651 within 1%
-Gaia-BHOI-015 AstroSpectroSB1 1 0.91959 OUTSIDE 1%
-Gaia-BHOI-017 AstroSpectroSB1 1 0.71221 OUTSIDE 1%
-Gaia-BHOI-026 AstroSpectroSB1 1 0.51218 OUTSIDE 1%
-Gaia-BHOI-027 AstroSpectroSB1 2 0.99842 within 1%
-Gaia-BHOI-037 AstroSpectroSB1 2 0.73074 OUTSIDE 1%
-Gaia-BHOI-041 AstroSpectroSB1 2 0.60309 OUTSIDE 1%
-Gaia-BHOI-044 AstroSpectroSB1 2 0.39060 OUTSIDE 1%
-Gaia-BHOI-046 AstroSpectroSB1 2 0.97211 OUTSIDE 1%
-Gaia-BHOI-057 AstroSpectroSB1 2 0.61765 OUTSIDE 1%
-Gaia-BHOI-058 SB1 3 1.00004 within 1%
-Gaia-BHOI-065 SB1 2 1.00004 within 1%
-Gaia-BHOI-075 AstroSpectroSB1 2 0.97968 OUTSIDE 1%
-Gaia-BHOI-078 AstroSpectroSB1 3 0.94610 OUTSIDE 1%
-Gaia-BHOI-081 SB1 3 1.00004 within 1%
-Gaia-BHOI-094 AstroSpectroSB1 2 0.95076 OUTSIDE 1%
-Gaia-BHOI-095 SB1 3 1.00004 within 1%
-Gaia-BHOI-106 SB1 3 1.00004 within 1%
-Gaia-BHOI-108 SB1 2 1.00004 within 1%
-Gaia-BHOI-112 SB1 3 1.00004 within 1%
-Gaia-BHOI-123 AstroSpectroSB1 2 0.99822 within 1%
-Gaia-BHOI-126 AstroSpectroSB1 2 0.90236 OUTSIDE 1%
+Gaia-BHOI-001 AstroSpectroSB1 1 0.55645 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-002 AstroSpectroSB1 1 0.18358 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-003 AstroSpectroSB1 1 0.82456 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-004 AstroSpectroSB1 1 0.97209 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-012 AstroSpectroSB1 1 0.99651 within 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-015 AstroSpectroSB1 1 0.91959 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-017 AstroSpectroSB1 1 0.71221 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-026 AstroSpectroSB1 1 0.51218 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-027 AstroSpectroSB1 2 0.99842 within 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-037 AstroSpectroSB1 2 0.73074 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-041 AstroSpectroSB1 2 0.60309 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-044 AstroSpectroSB1 2 0.39060 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-046 AstroSpectroSB1 2 0.97211 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-057 AstroSpectroSB1 2 0.61765 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-058 SB1 3 1.00004 within 1% 
+Gaia-BHOI-065 SB1 2 1.00004 within 1% 
+Gaia-BHOI-075 AstroSpectroSB1 2 0.97968 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-078 AstroSpectroSB1 3 0.94610 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-081 SB1 3 1.00004 within 1% 
+Gaia-BHOI-094 AstroSpectroSB1 2 0.95076 OUTSIDE 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-095 SB1 3 1.00004 within 1% 
+Gaia-BHOI-106 SB1 3 1.00004 within 1% 
+Gaia-BHOI-108 SB1 2 1.00004 within 1% 
+Gaia-BHOI-112 SB1 3 1.00004 within 1% 
+Gaia-BHOI-123 AstroSpectroSB1 2 0.99822 within 1%   divided by sin^3 i: 1.00004
+Gaia-BHOI-126 AstroSpectroSB1 2 0.90236 OUTSIDE 1%   divided by sin^3 i: 1.00004
 rows with a spectroscopic mass function: 26
 rows with mass_function_spectro but no semi_amplitude_primary: 0
 AstroSpectroSB1 rows 19 within 1%: 3 min ratio 0.1836 max ratio 0.9984
 SB1 rows 7 within 1%: 7 min ratio 1.0000 max ratio 1.0000
+AstroSpectroSB1 after dividing by sin^3 i: rows 19 within 1%: 19 min ratio 1.00004 max ratio 1.00004
