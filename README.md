@@ -150,3 +150,13 @@ The documentation defines the confidence levels in words and does not give the a
 - Level-2 primaries are much heavier and brighter: median `m1` 6.2 against 0.92 solar masses, median `abs_g_mag` -0.90 against 4.7.
 
 A reading that fits, offered as a guess from the data and not as the documented rule: level 1 is where the mass function alone puts the companion above about 3 solar masses whatever the visible star weighs, and level 2 is where the answer leans on the mass of a giant primary. The colour difference between the levels would then follow from which stars are giants, not from colour being used.
+
+## Row 027 (added 2026-12-12)
+
+Row 027 was the odd one in the list above: a sun-like primary, a mass-function lower bound of 3.24, no flag from any check here, and still level 2. The table explains it without a new query (`scripts/row027.py`, `results/out-row027.txt`).
+
+- Its catalogue companion mass follows the spectroscopic mass function, not the astrometric one. Solving the spectroscopic value (2.30) with the catalogue `m1` gives 3.6510, the catalogue `m2` to four decimals; the astrometric value (6.02) would give 7.61. The two mass functions differ by a factor of 2.6. In level 1 the same ratio stays between 0.79 and 1.12 on the 8 rows that have both.
+- So the catalogue's lower bound on the companion is 1.78 solar masses, below its own astrometric mass-function lower bound and below 3. No level-1 row has a companion lower bound under 4.93. In level 2 only 027 and 099 are under 3.
+- The orbit is the weakest kind in the table: eccentricity 0.9895 (the other two rows above 0.95, 078 and 115, are level 3 and refuted, one for "implausibly large eccentricity"), significance 5.35 (level-1 minimum 7.17), and a 19% error on the semi-major axis (level-1 maximum 14%).
+
+Correction to the per-row ledger's reading: `dark_m2_2sigma` there is computed from the astrometric mass function, which is why 027 showed no flag. For rows whose catalogue mass comes from the spectroscopic side, that column is not the catalogue's own bound. Row 027 is the only level-1 or level-2 row where the catalogue's `m2_lower` is below its `mass_function_astro_lower`.

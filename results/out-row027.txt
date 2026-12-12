@@ -1,0 +1,13 @@
+column,row027,level1_min,level1_max,level2_rank_of_027
+significance,5.3512,7.1688,986.2342,2 of 29
+eccentricity,0.9895,0.0024,0.9049,1 of 29
+a0_relative_error,0.1869,0.0010,0.1395,2 of 27
+m2_lower,1.7824,4.9325,35.6782,1 of 24
+f_spectro_over_f_astro,0.3825,0.7882,1.1184,2 of 10
+
+catalogue m2 3.6510; m2 solved from f_astro 7.6089; m2 solved from f_spectro 3.6510
+catalogue m2_lower 1.7824; mass_function_astro_lower 3.2372 (a companion mass is always above its mass function)
+level 1: rows with m2_lower 26; below 3: []; below own f_astro_lower: []
+level 2: rows with m2_lower 24; below 3: ['027', '099']; below own f_astro_lower: ['027']
+level 3: rows with m2_lower 68; below 3: 19; below own f_astro_lower: ['032', '115']
+rows with eccentricity above 0.95: [('027', '2', 0.9895, ''), ('078', '3', 0.9868, 'implausibly large eccentricity'), ('115', '3', 0.9899, 'bad bootstrap')]
