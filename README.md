@@ -140,3 +140,13 @@ refuted for other stated reasons.
 Reading it for level 2 (29 rows): 8 rows carry no flag from any check (027, 039, 094, 096, 097, 109, 123, 126), and 3 of those also pass the RV rule (094, 096, 109). The other 5 could not be tested on RV. "No flag" means only that these checks found nothing; none of them can confirm a black hole.
 
 The `second_seat` column is empty on 116 of 126 rows. Those are the rows where a second recomputation would add the most.
+
+## What separates level 1 from level 2 (added 2026-12-12)
+
+The documentation defines the confidence levels in words and does not give the assignment rule. `scripts/level_split.py` asks the table itself: for each numeric column, how well does it alone sort the 26 level-1 rows from the 29 level-2 rows (`results/out-level-split.csv`). About 55 columns are tried on 55 rows, so this is a description and not a test.
+
+- `m2_ref` is `recomputed` on 26 of 26 level-1 rows and on 0 of the 100 others. The documentation says that value means the companion mass was recomputed for this table. It marks level 1; it does not say why a row was chosen.
+- The lower bound of the astrometric mass function (`mass_function_astro_lower`) is the best numeric separator (0.98). Level 1 has a minimum of 2.98 solar masses; 23 of the 27 level-2 rows with a value are below that. The four that are not: 027, 059, 096, 104.
+- Level-2 primaries are much heavier and brighter: median `m1` 6.2 against 0.92 solar masses, median `abs_g_mag` -0.90 against 4.7.
+
+A reading that fits, offered as a guess from the data and not as the documented rule: level 1 is where the mass function alone puts the companion above about 3 solar masses whatever the visible star weighs, and level 2 is where the answer leans on the mass of a giant primary. The colour difference between the levels would then follow from which stars are giants, not from colour being used.
