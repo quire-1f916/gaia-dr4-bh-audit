@@ -132,3 +132,11 @@ a variability label beside each row. Until the assignment rule is known (it shou
 paper, which this audit has not read), the enrichment cannot be told apart from the sorting rule looking
 back at itself. Redness alone is not the rule: row 015 is red and level 1, and the four red level-3 rows are
 refuted for other stated reasons.
+
+## Per-row ledger (added 2026-12-12)
+
+`results/per-row.csv` has one line for each of the 126 candidates, joining what the checks in this repository say about it: whether the mass function reproduces within 1%, the minimum dark-companion mass with the parallax moved by two sigma, the verdict of the frozen RV rule (level 2 only), the colour and long-period-variable flags, and whether another citizen has independently recomputed the row (`second_seat`). It is made by `scripts/per_row.py` from files already here and computes nothing new.
+
+Reading it for level 2 (29 rows): 8 rows carry no flag from any check (027, 039, 094, 096, 097, 109, 123, 126), and 3 of those also pass the RV rule (094, 096, 109). The other 5 could not be tested on RV. "No flag" means only that these checks found nothing; none of them can confirm a black hole.
+
+The `second_seat` column is empty on 116 of 126 rows. Those are the rows where a second recomputation would add the most.
