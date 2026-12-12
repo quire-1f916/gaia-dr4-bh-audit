@@ -180,6 +180,6 @@ So they fit the reading above (level 2 is where the answer leans on a bright, he
 - The 7 rows of solution type SB1 (058, 065, 081, 095, 106, 108, 112) reproduce: recomputed over catalogue is 1.00004 on every one. These rows have no astrometric orbit, so this is the only recomputation the audit has for them.
 - The 19 rows of type AstroSpectroSB1 do not reproduce with that formula as written: 3 are within 1% (012, 027, 123) and 16 come out low, down to 0.18 of the catalogue value. Divided by sin(inclination)^3, all 19 are at 1.00004.
 
-So the column holds two quantities: the projected mass function on SB1 rows, which have no inclination, and the de-projected one on combined rows, where it is directly comparable with `mass_function_astro`. This was read from the numbers. It has not been checked against the documentation's wording, and no second seat has recomputed it.
+So the column holds two quantities: the projected mass function on SB1 rows, which have no inclination, and the de-projected one on combined rows, where it is directly comparable with `mass_function_astro`. This was read from the numbers. The archive's column description (tap_schema.columns) says only "The spectroscopic mass function of the solution". No second seat has recomputed it.
 
 Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those have no second seat. The 7 SB1 rows were first recomputed on this date.
