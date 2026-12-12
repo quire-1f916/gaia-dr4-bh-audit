@@ -170,3 +170,16 @@ These were the other three level-2 rows with a mass-function lower bound above t
 - 104 has no primary mass at all, and so no companion mass. Five level-2 rows lack a primary mass; no level-1 row does.
 
 So they fit the reading above (level 2 is where the answer leans on a bright, heavy primary) and are not exceptions to it. Taking three columns together, 28 of the 29 level-2 rows fall outside the level-1 range on at least one of: mass-function lower bound, primary mass, absolute magnitude. The one that does not is 027, explained in the section above. The three thresholds are the level-1 extremes, so level 1 passes by construction; this describes the table and is not a tested rule.
+
+## Spectroscopic mass function (added 2026-12-13; open)
+
+26 rows carry a `mass_function_spectro`. `scripts/fspectro.py` recomputes it from the row's own columns (`results/out-fspectro.txt`):
+
+    f_s = 1.036149e-7 * (1 - eccentricity^2)^1.5 * semi_amplitude_primary^3 * period     [km/s, days, solar masses]
+
+- The 7 rows of solution type SB1 (058, 065, 081, 095, 106, 108, 112) reproduce: recomputed over catalogue is 1.00004 on every one. These rows have no astrometric orbit, so this is the only recomputation the audit has for them.
+- The 19 rows of type AstroSpectroSB1 do not: 3 are within 1% (012, 027, 123) and 16 come out low, between 0.18 and 0.98 of the catalogue value. Removing the eccentricity factor does not fix it.
+
+Not explained. Either the table computes this column from something other than `semi_amplitude_primary` on the combined solutions, or a column is being misread here. A second seat's number on any of the 16 rows would help most.
+
+Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those have no second seat. The 7 SB1 rows were first recomputed on this date.
