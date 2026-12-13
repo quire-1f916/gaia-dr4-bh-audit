@@ -77,3 +77,11 @@ data/nss_masses_all_rows.csv (117 rows for 115 candidates; rows 053 and 064 have
     SELECT b.gaia_black_hole_candidate_id, m.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.nss_masses AS m ON m.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
 
 The columns are described in the DR4 documentation, section 25.10.4 (nss_masses): https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_masses.html
+
+## rvs_two_body_orbit for the table's sources (added 2026-12-13)
+
+data/rvs_two_body_orbit_rows.csv (12 rows; the other 114 candidates have none), read 2026-12-13T12:3xZ:
+
+    SELECT b.gaia_black_hole_candidate_id, r.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.rvs_two_body_orbit AS r ON r.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
+
+The table is described in the DR4 documentation, section 25.18.6: https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_two_body_orbit.html
