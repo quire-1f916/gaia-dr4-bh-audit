@@ -1,0 +1,2 @@
+gaia_black_hole_candidate_id,source_id,solution_type,solution_origin,model_type,dbic_k0,dbic_k1_hp,dbic_k1_a0_h0,dbic_k1_a2_h0,periodogram_period,periodogram_log10fap,reduced_chi2_with_jitter,reduced_chi2_without_jitter,dfreq_h3,scanangle_ampl_h3,scanangle_ampl_h3_error,semi_major_axis_h3,semi_major_axis_h3_error
+Gaia-BHOI-032,1643533595900161152,OrbitalAlternativeJerk,nss_multiple_orbits,K1A3,162.81268,8.163856,75.56903,5.002105,726.72705,-27.56723,1.3231785,1.7870674,1.6096779449463472E-7,0.019443,0.035222,1.592635,0.055965

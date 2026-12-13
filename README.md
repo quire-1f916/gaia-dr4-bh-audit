@@ -294,3 +294,19 @@ Row 005 is not alone, and that limits what the section above can carry. `scripts
 - level 3: 4 of 71 (067 above; 087, 122, 125 below)
 
 So the single-star fit disagrees with the parallax most often in the top tier, in both directions. A fit that assumes one ordinary star may simply do badly on the kind of star a real candidate has, and rows 006, 010 and 015 are ones where the table itself sets the fit aside and assumes a primary mass. Row 005 remains the only row with both this mismatch and the flux ratio state described above.
+
+## The other non-single-star tables (added 2026-12-13T19:1xZ; open)
+
+Run for all 126 sources (`scripts/other_nss_tables.py`, `results/out-other-nss-tables.txt`, queries in QUERIES.md).
+
+No candidate has a row in `rv_combined_orbital_solutions`, `vari_compact_companion`, `nss_non_linear_spectro`, `nss_acceleration_astro`, `nss_vim_fl`, or the `k2_a0` and `k1_a0` alternative-validation tables. Each of those tables was counted first and is not empty, so the zero is a zero of the join.
+
+`nss_multiplicity` has a row for 18 of the 126 rows of `bh_two_body_orbit`. Per the documentation (25.10.8) that means a catalogued neighbour within 4 arcsec with parallax above 0.1 mas; it does not mean a physical pair. By level: 3 of the 26 level-1 rows (001, 003, 008), 7 of the 29 level-2 rows (072, 075, 085, 104, 110, 111, 126), 8 of the 71 level-3 rows. Ten of the 55 rows with no refute reason, eight of the 71 rows with one.
+
+- Row 126 (level 2, combined, no refute reason, the one row kept in the `_supp` table) sits in a chain of 68 such pairs. The documentation says a large number identifies a crowded environment and gives 20 as the maximum inside one 4 arcsec radius. Nothing in the row's `notes` says so. This audit has not measured what a field that crowded does to the astrometry or the spectra of this source.
+- Row 073 (level 3, refuted as inconsistent with the velocities) sits in a chain of 13, and is one of three candidates in `nss_resolved_pair` (`DiverseAcceleration`, companion at 3.1 arcsec; the primary's acceleration is flagged significant). Rows 040 and 091 are the other two (2.8 and 3.2 arcsec); all three already carry a refute reason.
+- Rows 003, 075 and 111 have two, two and three pairs.
+
+Row 032 (already pulled on 12-10, `data/row032_nss_multiple_orbits.csv`): the same source has a second published orbit in `nss_multiple_orbits`, period 727 days against the table's 30.2 days. The quantity (a0/parallax)^3 / P^2 is 2.79 on the table's orbit and 0.0034 on the other. The table row is level 3 with refute reason "bad bootstrap", so the table had already set it aside; the second orbit shows what the alternative reading is.
+
+None of this has a second seat.

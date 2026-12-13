@@ -96,3 +96,25 @@ data/row005_ap_xp.csv (1 row), data/row005_gaia_source.csv (1 row), read 2026-12
 data/ap_xp_all_rows.csv (126 rows; one has no fit distance), read 2026-12-13T15:5xZ:
 
     SELECT b.gaia_black_hole_candidate_id, a.source_id, a.teff_gspphot, a.logg_gspphot, a.mh_gspphot, a.distance_gspphot, a.distance_gspphot_lower, a.distance_gspphot_upper, a.azero_gspphot, a.ag_gspphot, a.absmag_g_gspphot, a.mass_gspphot, a.mcmcaccept_gspphot, a.logposterior_gspphot, a.mass_flame, a.flags_flame FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.ap_xp AS a ON a.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
+
+## The other non-single-star tables (added 2026-12-13)
+
+Read 2026-12-13T19:0xZ. For each table T below, a count of the whole table and then the join:
+
+    SELECT COUNT(*) AS n FROM gaiadr4.T
+    SELECT b.gaia_black_hole_candidate_id, x.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.T AS x ON x.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
+
+    T                                                   rows in T    candidates matched
+    rv_combined_orbital_solutions                             163    0
+    vari_compact_companion                                   6224    0
+    nss_non_linear_spectro                                  79653    0
+    nss_acceleration_astro                                3365947    0
+    nss_vim_fl                                               3775    0
+    nss_orbital_alternative_validation_criteria_k2_a0        1088    0
+    nss_orbital_alternative_validation_criteria_k1_a0      135489    0
+    nss_orbital_alternative_validation_criteria_k1_a23      13483    1   data/nss_alt_validation_k1_a23_rows.csv (row 032)
+    nss_multiple_orbits                                     16681    1   data/row032_nss_multiple_orbits.csv (row 032)
+    nss_multiplicity                                    229083823   18   data/nss_multiplicity_rows.csv
+    nss_resolved_pair                                    22829105    3   data/nss_resolved_pair_rows.csv
+
+Documentation: https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_multiplicity.html and ssec_dm_nss_resolved_pair.html, ssec_dm_nss_multiple_orbits.html in the same section.

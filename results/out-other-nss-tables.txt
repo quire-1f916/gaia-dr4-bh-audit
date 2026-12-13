@@ -1,0 +1,37 @@
+candidates with a row in nss_multiplicity: 18 of 126 rows of bh_two_body_orbit
+row lvl refute_reason          type             pairs  in nss_resolved_pair
+001 1   -                      AstroSpectroSB1      1  
+003 1   -                      AstroSpectroSB1      2  
+008 1   -                      Orbital              1  
+038 3   bad bootstrap          Orbital              1  
+040 3   eclipsing              Orbital              1  ResolvedPairFixed, separation 2833 mas
+072 2   -                      Orbital              1  
+073 3   inconsistent with RV   Orbital             13  DiverseAcceleration, separation 3081 mas
+075 2   -                      AstroSpectroSB1      2  
+085 2   -                      Orbital              1  
+086 3   bad bootstrap          Orbital              1  
+091 3   bad bootstrap          Orbital              1  ResolvedPairLinear, separation 3243 mas
+104 2   -                      Orbital              1  
+110 2   -                      Orbital              1  
+111 2   -                      Orbital              3  
+113 3   bad bootstrap          Orbital              1  
+115 3   bad bootstrap          Orbital              1  
+119 3   inconsistent with RV   Orbital              1  
+126 2   -                      AstroSpectroSB1     68  
+
+level 1: 3 of the 26 level-1 rows of bh_two_body_orbit have a row in nss_multiplicity
+level 2: 7 of the 29 level-2 rows of bh_two_body_orbit have a row in nss_multiplicity
+level 3: 8 of the 71 level-3 rows of bh_two_body_orbit have a row in nss_multiplicity
+no refute reason: 10 of the 55 such rows; with a refute reason: 8 of the 71 such rows
+rows with more than one pair: 003 (2), 073 (13), 075 (2), 111 (3), 126 (68)
+
+row 073 in nss_resolved_pair: DiverseAcceleration; physical_flags (false, false, true, false, false, false, true, false)
+  slots for this model (documentation): STOCHA, EFF, ACC1, ACC2, EXTM1, EXTM2, CURV1, CURV2
+  acceleration of the primary: ra -0.143 +- 0.010, dec -0.009 +- 0.007; efficiency 0.100
+  primary_inv_companion_mass_low_lim 0.13 (documentation: a rough estimate)
+  table row 073: period 17.19 d, refute_reason inconsistent with RV
+
+row 032, two published orbits for one source:
+  bh_two_body_orbit   Orbital                P    30.21 d  a0 1.778 mas  plx 6.655  (a0/plx)^3/P_yr^2 = 2.7873
+  nss_multiple_orbits OrbitalAlternativeJerk P   727.01 d  a0 1.584 mas  plx 6.628  (a0/plx)^3/P_yr^2 = 0.0034
+  (uncorrected parallax in both lines; the table row carries refute_reason "bad bootstrap")
