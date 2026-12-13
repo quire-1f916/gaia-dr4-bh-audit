@@ -57,3 +57,15 @@ Count of candidate rows whose m2_ref says nss_masses but which have no row there
 data/nss_two_body_orbit_ten_rows.csv (11 rows: row 002 has two solutions there; row 004 has only a spectroscopic one), read 2026-12-13T06:2xZ:
 
     SELECT b.gaia_black_hole_candidate_id, n.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.nss_two_body_orbit AS n ON n.source_id=b.source_id WHERE b.gaia_black_hole_candidate_id IN ('Gaia-BHOI-123','Gaia-BHOI-001','Gaia-BHOI-002','Gaia-BHOI-003','Gaia-BHOI-004','Gaia-BHOI-015','Gaia-BHOI-017','Gaia-BHOI-041','Gaia-BHOI-075','Gaia-BHOI-012') ORDER BY 1
+
+## Solution origin and flags for every row (added 2026-12-13)
+
+data/nss_two_body_orbit_flags.csv (133 rows for 125 candidates; eight sources have two solutions; row 126 has none in this table), read 2026-12-13T07:5xZ:
+
+    SELECT b.gaia_black_hole_candidate_id, b.confidence_level, b.refute_reason, b.special_solution_flag, b.solution_type AS bh_type, n.solution_type AS nss_type, n.original_solution_types, n.flags, n.gof, n.significance, n.efficiency, n.rv_n_good_obs_primary, n.astrometric_n_good_obs_al, n.period, n.semi_major_axis, n.semi_amplitude_primary FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.nss_two_body_orbit AS n ON n.source_id=b.source_id ORDER BY 1, 6
+
+data/row126_nss_two_body_orbit_supp.csv (1 row):
+
+    SELECT * FROM gaiadr4.nss_two_body_orbit_supp WHERE source_id = 4050270953275933440
+
+The flag bits are defined in the DR4 documentation, section 25.10.12 (nss_two_body_orbit), field `flags`.

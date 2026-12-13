@@ -213,7 +213,16 @@ Checked against the main table (`data/nss_two_body_orbit_ten_rows.csv`, query in
 
 Row 123 is the level-2 row whose spectroscopic mass function is 34 times below its astrometric one. Its solution is copied unchanged from `nss_two_body_orbit`, so the mismatch is in the archive's own combined fit and not something this table introduced. In velocity terms: the photocentre orbit, if the companion is dark, predicts a semi-amplitude of 82.9 km/s for the visible star; the fitted value is 25.5 km/s, from 13 good velocity measurements. A companion that gives light cannot explain that direction, since it makes the photocentre move less than the star, not more.
 
-Two things in the main table set this row apart from 012, 041 and 075: `original_solution_types` is `(StochasticSB1ScanAngleK1, Orbital)` where theirs is `(SB1, Orbital)`, and `flags` is non-zero (148618787703227392, bits 10, 52 and 57) where theirs is 0. What those bits and that solution type mean has not been read yet. The catalogue companion mass for this row (4.46) uses the astrometric orbit alone (`combination_method` ORBITAL_M1).
+Two things in the main table set this row apart from 012, 041 and 075: `original_solution_types` is `(StochasticSB1ScanAngleK1, Orbital)` where theirs is `(SB1, Orbital)`, and `flags` is non-zero (148618787703227392, bits 10, 52 and 57) where theirs is 0. The catalogue companion mass for this row (4.46) uses the astrometric orbit alone (`combination_method` ORBITAL_M1).
+
+### What the flags say (added 2026-12-13)
+
+From the documentation of `nss_two_body_orbit` (section 25.10.12) and one query over all rows (`data/nss_two_body_orbit_flags.csv`):
+
+- Bit 10 is NO_SIGNIFICANT_PERIODS_CAN_BE_FOUND: on the spectroscopic side no significant period could be derived. Bit 52 is STOCHASTIC_TO_ORBITAL, a combination that starts from a stochastic solution. Two candidate rows carry both: 123 and 027. They are also the only two unrefuted rows whose spectroscopic mass function is less than half the astrometric one (ratios 0.029 and 0.38; every other unrefuted combined row is at 0.79 or above). So on these two the spectroscopic value comes from velocities that showed no period of their own and were fitted at the astrometric period. The documentation page lists the stochastic solution types without defining them, and its text for bit 57 (on row 123) speaks of eclipsing combinations; neither has been resolved here.
+- Bit 56, TREND_COMBINATION, is on the five combined rows whose spectroscopic side was a trend and not an orbit: 003, 015, 037, 046, 078.
+- Bits 49, 54 and 55 together (a combination of the astrometric and spectroscopic solutions was tried and rejected for a large goodness-of-fit value) are on 11 of the 16 rows refuted as "inconsistent with RV". They are also on 8 of the 28 level-2 candidates present in this table (042, 043, 065, 074, 085, 096, 107, 111) and on 6 of the 26 level-1 rows (002, 008, 016, 017, 018, 022). So the flag is not a refutation in itself, but it is a second, independent mark that the velocities and the astrometric orbit did not fit together, and it is already in the archive.
+- Row 126 has no row in `nss_two_body_orbit`. It is in `nss_two_body_orbit_supp`, the table of sources "detected as missing from the main catalogue table", and is identical to that row in all 41 shared columns (`data/row126_nss_two_body_orbit_supp.csv`).
 
 ## Spectroscopic against astrometric mass function (added 2026-12-13; open)
 
