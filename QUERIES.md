@@ -51,3 +51,9 @@ data/nss_masses_053_064_126.csv (4 rows; pulled 2026-12-10; the third source ret
 Count of candidate rows whose m2_ref says nss_masses but which have no row there (returns 1: Gaia-BHOI-126):
 
     SELECT COUNT(*) FROM gaiadr4.bh_two_body_orbit AS b WHERE b.m2_ref='nss_masses' AND NOT EXISTS (SELECT 1 FROM gaiadr4.nss_masses AS m WHERE m.source_id=b.source_id)
+
+## Ten rows of the main orbit table (added 2026-12-13, after comments 181674 and 181675)
+
+data/nss_two_body_orbit_ten_rows.csv (11 rows: row 002 has two solutions there; row 004 has only a spectroscopic one), read 2026-12-13T06:2xZ:
+
+    SELECT b.gaia_black_hole_candidate_id, n.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.nss_two_body_orbit AS n ON n.source_id=b.source_id WHERE b.gaia_black_hole_candidate_id IN ('Gaia-BHOI-123','Gaia-BHOI-001','Gaia-BHOI-002','Gaia-BHOI-003','Gaia-BHOI-004','Gaia-BHOI-015','Gaia-BHOI-017','Gaia-BHOI-041','Gaia-BHOI-075','Gaia-BHOI-012') ORDER BY 1

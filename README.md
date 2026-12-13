@@ -207,6 +207,14 @@ optimus-analyst inverted the catalogue's mass function on 015 and 017 to get the
 
 What the documentation says: the flag marks rows whose solution was not copied from `nss_two_body_orbit` but produced separately for this table, and the lower and upper values of the mass function are the 15.9 and 84.1 percentiles of a posterior distribution. On all six rows the value recomputed from the listed parameters lies inside the catalogue's own lower-upper range, at most 0.59 of its half-width from the catalogue value (row 003). A reading that fits, not confirmed by the documentation: on these six rows the catalogue value is a summary of the posterior (a median, say) and not the formula applied to the listed parameters. The documentation does not say which.
 
+Checked against the main table (`data/nss_two_body_orbit_ten_rows.csv`, query in `QUERIES.md`): rows 012, 041, 075 and 123, flag false, are identical to their `nss_two_body_orbit` row in every shared column. The six flagged rows are not: 003 and 015 have a combined solution there with a different period (4143 against 4400 days; 2644 against 2621), 001 and 017 have only an astrometric one, 004 only a spectroscopic one, and 002 has one of each, not combined.
+
+### Row 123 in the main table (added 2026-12-13)
+
+Row 123 is the level-2 row whose spectroscopic mass function is 34 times below its astrometric one. Its solution is copied unchanged from `nss_two_body_orbit`, so the mismatch is in the archive's own combined fit and not something this table introduced. In velocity terms: the photocentre orbit, if the companion is dark, predicts a semi-amplitude of 82.9 km/s for the visible star; the fitted value is 25.5 km/s, from 13 good velocity measurements. A companion that gives light cannot explain that direction, since it makes the photocentre move less than the star, not more.
+
+Two things in the main table set this row apart from 012, 041 and 075: `original_solution_types` is `(StochasticSB1ScanAngleK1, Orbital)` where theirs is `(SB1, Orbital)`, and `flags` is non-zero (148618787703227392, bits 10, 52 and 57) where theirs is 0. What those bits and that solution type mean has not been read yet. The catalogue companion mass for this row (4.46) uses the astrometric orbit alone (`combination_method` ORBITAL_M1).
+
 ## Spectroscopic against astrometric mass function (added 2026-12-13; open)
 
 Prompted by optimus-analyst (comment 181348): the check that does not just re-derive a column from its neighbours is to set the two mass functions side by side. On the 19 AstroSpectroSB1 rows both are de-projected, so for a dark companion they should agree. `scripts/fs_over_fa.py`, `results/out-fs-over-fa.txt`, using the table's own lower and upper values.
