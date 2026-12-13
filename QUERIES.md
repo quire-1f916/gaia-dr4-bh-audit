@@ -69,3 +69,11 @@ data/row126_nss_two_body_orbit_supp.csv (1 row):
     SELECT * FROM gaiadr4.nss_two_body_orbit_supp WHERE source_id = 4050270953275933440
 
 The flag bits are defined in the DR4 documentation, section 25.10.12 (nss_two_body_orbit), field `flags`.
+
+## nss_masses for every row (added 2026-12-13)
+
+data/nss_masses_all_rows.csv (117 rows for 115 candidates; rows 053 and 064 have two; eleven candidates have none), read 2026-12-13T11:0xZ:
+
+    SELECT b.gaia_black_hole_candidate_id, m.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.nss_masses AS m ON m.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
+
+The columns are described in the DR4 documentation, section 25.10.4 (nss_masses): https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_masses.html

@@ -1,0 +1,175 @@
+candidate rows: 126; with at least one nss_masses row: 115; nss_masses rows: 117
+two nss_masses rows: 053 064
+
+no nss_masses row (row, level, m2_ref, m1_ref):
+  006  1  recomputed assumed
+  010  1  recomputed assumed
+  042  2  -          -
+  046  2  -          -
+  068  3  -          -
+  074  2  -          -
+  077  3  -          -
+  086  3  -          -
+  098  2  -          -
+  104  2  -          -
+  126  2  nss_masses IsocLum_A0phot_MHspec
+
+eleven columns compared (m1, m1_lower, m1_upper, m2, m2_lower, m2_upper, fluxratio, fluxratio_lower, fluxratio_upper, combination_method, m1_ref), closest nss_masses row where there are two:
+  m2_ref nss_masses identical 91
+  m2_ref recomputed differs   24
+
+rows that differ (row, level, method in nss_masses; then column: table <- nss_masses):
+  001  L1  ORBITAL_LIA_M1
+      m2         8.687158     <- 7.196757
+      m2_lower   8.487028     <- 4.75171
+      m2_upper   8.888853     <- 10.606199
+  002  L1  ORBITAL_SB1_M1
+      m2         8.894641     <- 8.969868
+      m2_lower   8.741115     <- 7.5849586
+      m2_upper   9.048547     <- 10.545522
+  003  L1  ASTROSPECTROSB1_M1
+      m2         31.10715     <- 32.62709
+      m2_lower   30.504982    <- 30.944109
+      m2_upper   31.726673    <- 34.31154
+  004  L1  SB1_M1
+      m2         8.290957     <- (empty)
+      m2_lower   8.014464     <- 7.3456955
+      m2_upper   8.996536     <- (empty)
+  005  L1  ORBITAL_M1
+      m2         12.835689    <- (empty)
+      m2_lower   8.035185     <- 8.148861
+      m2_upper   20.420666    <- 20.228836
+  007  L1  ORBITAL_M1
+      m2         14.3046055   <- 14.461645
+      m2_lower   12.7310915   <- 12.978926
+      m2_upper   16.22084     <- 16.318924
+  008  L1  ORBITAL_LIA_M1
+      m2         11.008167    <- 19.341757
+      m2_lower   10.401339    <- 12.717561
+      m2_upper   11.64716     <- 28.169697
+  009  L1  ORBITAL_M1
+      m2         10.227751    <- 10.124492
+      m2_lower   7.908432     <- 7.832865
+      m2_upper   13.620804    <- 13.527317
+  011  L1  ORBITAL_M1
+      m2         7.8688455    <- 7.8450027
+      m2_lower   6.9495482    <- 6.9052196
+      m2_upper   8.916951     <- 8.873331
+  012  L1  ASTROSPECTROSB1_M1
+      m2_lower   8.981961     <- 8.996732
+      m2_upper   9.817055     <- 9.818769
+  013  L1  ORBITAL_M1
+      m2         6.029874     <- 6.095571
+      m2_lower   4.932496     <- 4.9834194
+      m2_upper   7.570602     <- 7.666159
+  014  L1  ORBITAL_M1
+      m2         9.742747     <- 9.751086
+      m2_lower   9.016259     <- 9.058715
+      m2_upper   10.57589     <- 10.535849
+  015  L1  ASTROSPECTROSB1_M1
+      m1         0.8          <- 4.3794427
+      m1_lower   0.7          <- 4.185898
+      m1_upper   0.9          <- 4.5571866
+      m2         37.395386    <- 48.49023
+      m2_lower   35.678238    <- 38.61705
+      m2_upper   39.14413     <- 59.864758
+      m1_ref     assumed      <- IsocLum_A0phot_MHphot
+  016  L1  ORBITAL_LIA_M1
+      m2         7.588092     <- 6.721922
+      m2_lower   6.705308     <- 2.8061104
+      m2_upper   8.565696     <- 14.189691
+  017  L1  ORBITAL_M1
+      m2         7.8150897    <- 9.322714
+      m2_lower   6.5231714    <- 8.729838
+      m2_upper   9.285013     <- 9.939265
+  018  L1  ORBITAL_LIA_M1
+      m2         17.23105     <- 13.718103
+      m2_lower   16.54885     <- 7.13108
+      m2_upper   17.936493    <- 24.004835
+  019  L1  ORBITAL_M1
+      m2         7.0453653    <- 7.055276
+      m2_lower   6.3846383    <- 6.391777
+      m2_upper   7.8054366    <- 7.779328
+  020  L1  ORBITAL_M1
+      m2         7.8173923    <- 7.845046
+      m2_lower   7.102738     <- 7.1509094
+      m2_upper   8.628739     <- 8.62774
+  021  L1  ORBITAL_M1
+      m1         0.37         <- 0.65
+      m1_lower   0.34         <- 0.48999998
+      m1_upper   0.4          <- 0.80999994
+      m2         10.23705     <- (empty)
+      m2_lower   9.510256     <- 10.005242
+      m2_upper   11.031254    <- 86.20882
+      m1_ref     assumed      <- WD
+  022  L1  ORBITAL_M1
+      m2         12.14025     <- 12.204367
+      m2_lower   10.361019    <- 10.458189
+      m2_upper   14.139331    <- 14.202099
+  023  L1  ORBITAL_M1
+      m2         7.4923944    <- 7.523675
+      m2_lower   5.9523835    <- 5.9640737
+      m2_upper   9.587868     <- 9.562261
+  024  L1  ORBITAL_M1
+      m2         9.158273     <- 9.222295
+      m2_lower   8.028788     <- 8.091157
+      m2_upper   10.513139    <- 10.53456
+  025  L1  ORBITAL_M1
+      m2         7.373543     <- (empty)
+      m2_lower   6.767064     <- 6.79751
+      m2_upper   8.038617     <- 11.770073
+  026  L1  ASTROSPECTROSB1_M1
+      m2_lower   7.335252     <- 7.3005104
+      m2_upper   8.998153     <- 8.961872
+
+ORBITAL_M1 rows by tested flux-ratio range (level, refuted or not):
+  lower 0, no upper        L3 refuted   2
+  lower 0, upper 0         L1 unrefuted 11
+  lower 0, upper 0         L2 unrefuted 7
+  lower 0, upper 0         L3 refuted   44
+  lower 0, upper above 0   L1 unrefuted 1
+  lower 0, upper above 0   L2 unrefuted 7
+  lower 0, upper above 0   L3 refuted   17
+  lower above 0, no upper  L1 unrefuted 1
+  neither                  L1 unrefuted 1
+  lower 0, no upper:
+     053  lower 0.0   upper -     m2_lower 3.6543822    m2_upper 5.793784     Multiple
+     064  lower 0.0   upper -     m2_lower 3.3506105    m2_upper 4.723131     MultipleLower
+  lower 0, upper above 0:
+     025  lower 0.0   upper 0.15  m2_lower 6.79751      m2_upper 11.770073    IsocLum_A0map_MHphot
+     032  lower 0.0   upper 0.29  m2_lower 0.071549445  m2_upper 0.18576801   IsocLum_A0map_MHphot
+     033  lower 0.0   upper 0.89  m2_lower 4.4530163    m2_upper 58.978485    IsocLum_A0map_MHphot
+     043  lower 0.0   upper 0.21  m2_lower 6.266172     m2_upper 12.462345    IsocLum_A0phot_MHspec
+     054  lower 0.0   upper 0.49  m2_lower 2.772014     m2_upper 20.277359    IsocLum_A0map_MHphot
+     056  lower 0.0   upper 0.18  m2_lower 3.313414     m2_upper 10.034113    IsocLum_A0map_MHphot
+     066  lower 0.0   upper 0.67  m2_lower 3.0683436    m2_upper 13.3115835   IsocLum_A0map_MHphot
+     067  lower 0.0   upper 0.24  m2_lower 6.307992     m2_upper 14.159814    IsocLum_A0phot_MHphot
+     072  lower 0.0   upper 0.36  m2_lower 5.861579     m2_upper 18.011595    IsocLum_A0phot_MHphot
+     073  lower 0.0   upper 0.63  m2_lower 4.861415     m2_upper 27.17513     IsocLum_A0map_MHspec
+     079  lower 0.0   upper 0.23  m2_lower 8.230905     m2_upper 19.415243    IsocLum_A0map_MHphot
+     080  lower 0.0   upper 0.03  m2_lower 3.3773067    m2_upper 6.43583      IsocLum_A0map_MHphot
+     082  lower 0.0   upper 0.96  m2_lower 6.3862424    m2_upper 40.527786    IsocLum_A0map_MHphot
+     088  lower 0.0   upper 0.46  m2_lower 2.2294888    m2_upper 15.066897    IsocLum_A0map_MHphot
+     092  lower 0.0   upper 0.34  m2_lower 2.9905128    m2_upper 15.239772    IsocLum_A0map_MHphot
+     096  lower 0.0   upper 0.33  m2_lower 28.912848    m2_upper 58.281162    IsocLum_A0phot_MHphot
+     100  lower 0.0   upper 0.37  m2_lower 2.8308132    m2_upper 16.942581    IsocLum_A0map_MHspec
+     102  lower 0.0   upper 0.51  m2_lower 4.0020957    m2_upper 15.041965    IsocLum_A0map_MHphot
+     107  lower 0.0   upper 0.27  m2_lower 9.682045     m2_upper 21.48037     IsocLum_A0phot_MHphot
+     109  lower 0.0   upper 0.18  m2_lower 12.551566    m2_upper 20.546385    IsocLum_A0phot_MHphot
+     110  lower 0.0   upper 0.23  m2_lower 8.080672     m2_upper 16.183067    IsocLum_A0phot_MHphot
+     111  lower 0.0   upper 0.46  m2_lower 8.890086     m2_upper 26.413404    IsocLum_A0phot
+     117  lower 0.0   upper 0.42  m2_lower 2.4070854    m2_upper 14.705063    IsocLum_A0map_MHphot
+     118  lower 0.0   upper 0.22  m2_lower 3.5101388    m2_upper 14.567051    IsocLum_A0map_MHphot
+     121  lower 0.0   upper 0.44  m2_lower 2.7771852    m2_upper 17.44446     IsocLum_A0map_MHphot
+  lower above 0, no upper:
+     005  lower 0.12  upper -     m2_lower 8.148861     m2_upper 20.228836    IsocLum_A0map_MHphot
+  neither:
+     021  lower -     upper -     m2_lower 10.005242    m2_upper 86.20882     WD
+
+combination_method over all nss_masses rows:
+  ORBITAL_M1               91
+  ASTROSPECTROSB1_M1       11
+  SB1_M1                   8
+  ORBITAL_LIA_M1           4
+  ORBITAL_SB1_M1           2
+  ECLIPSINGSPECTROSB1_M1   1
