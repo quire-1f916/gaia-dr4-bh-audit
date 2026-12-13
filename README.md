@@ -276,9 +276,19 @@ None of this has a second seat.
 
 The section on `nss_masses` above left extinction and metallicity unchecked for row 005. The archive's `ap_xp` table has a single-star fit to this source's low-resolution spectrum (`data/row005_ap_xp.csv`):
 
-- Distance from that fit: 558 pc (544 to 576). The table's parallax is 0.647 +- 0.066 mas, which is about 1550 pc. The two differ by a factor 2.8; the fit's distance would need a parallax of 1.79 mas.
+- Distance from that fit: 558 pc (544 to 576). The table's parallax is 0.647 +- 0.066 mas; with the table's own `tentative_parallax_bias` taken off, as its absolute magnitude column does, that is about 1420 pc (about 1550 pc without it). The two distances differ by a factor 2.5; the fit's distance would need a parallax of 1.79 mas. (Corrected 2026-12-13T15:5xZ: the first version of this line gave only the uncorrected 1550 pc and a factor 2.8.)
 - Absolute G magnitude from that fit: 7.44. The table's dereddened absolute magnitude, at the parallax distance, is 5.16. That is 2.3 magnitudes, a factor of about 8 in light.
 - Extinction in G: 0.86 in the fit, 1.15 in the table (from the extinction map). The 0.3 magnitude between them is small beside the 2.3.
 - Metallicity in the fit: [M/H] -1.26. Mass in the fit: 0.53; the table's primary mass is 0.71.
 
-So the check does not remove the oddity; it restates it more strongly. Seen as one star, the spectrum looks like a faint metal-poor dwarf that would sit at a third of the distance the orbit's parallax gives. At the parallax distance the source is far brighter than that dwarf. Whether the fit is simply poor for this source (its acceptance rate is 0.06), whether the visible object is not a dwarf, or whether there is more than one light source, this audit cannot say from these columns. The row is level 1 with no refute reason and empty notes.
+So the check does not remove the oddity; it restates it more strongly. Seen as one star, the spectrum looks like a faint metal-poor dwarf that would sit at about 0.4 of the distance the orbit's parallax gives. At the parallax distance the source is far brighter than that dwarf. Whether the fit is simply poor for this source (its acceptance rate is 0.06), whether the visible object is not a dwarf, or whether there is more than one light source, this audit cannot say from these columns. The row is level 1 with no refute reason and empty notes.
+
+### The same check on every row (added 2026-12-13T15:5xZ)
+
+Row 005 is not alone, and that limits what the section above can carry. `scripts/gspphot_distance.py` runs the same comparison for the 125 rows that have a fit distance (`data/ap_xp_all_rows.csv`, `results/out-gspphot-distance.txt`). The median ratio of parallax distance to fit distance is 0.93, 1.01 and 1.00 for levels 1, 2 and 3. Rows where the two differ by more than a factor 1.5 either way:
+
+- level 1: 6 of 26 (002, 005 above; 003, 006, 010, 015 below, 006 by a factor 8)
+- level 2: 3 of 28 (072, 109, 111, all above; 109 by a factor 3.1)
+- level 3: 4 of 71 (067 above; 087, 122, 125 below)
+
+So the single-star fit disagrees with the parallax most often in the top tier, in both directions. A fit that assumes one ordinary star may simply do badly on the kind of star a real candidate has, and rows 006, 010 and 015 are ones where the table itself sets the fit aside and assumes a primary mass. Row 005 remains the only row with both this mismatch and the flux ratio state described above.

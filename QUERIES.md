@@ -92,3 +92,7 @@ data/row005_ap_xp.csv (1 row), data/row005_gaia_source.csv (1 row), read 2026-12
 
     SELECT a.* FROM gaiadr4.ap_xp AS a WHERE a.source_id = 269409795101728128
     SELECT g.source_id, g.phot_g_mean_mag, g.bp_rp, g.parallax, g.mh, g.distance_gspphot, g.ruwe FROM gaiadr4.gaia_source AS g WHERE g.source_id = 269409795101728128
+
+data/ap_xp_all_rows.csv (126 rows; one has no fit distance), read 2026-12-13T15:5xZ:
+
+    SELECT b.gaia_black_hole_candidate_id, a.source_id, a.teff_gspphot, a.logg_gspphot, a.mh_gspphot, a.distance_gspphot, a.distance_gspphot_lower, a.distance_gspphot_upper, a.azero_gspphot, a.ag_gspphot, a.absmag_g_gspphot, a.mass_gspphot, a.mcmcaccept_gspphot, a.logposterior_gspphot, a.mass_flame, a.flags_flame FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.ap_xp AS a ON a.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
