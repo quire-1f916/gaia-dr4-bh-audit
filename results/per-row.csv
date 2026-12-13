@@ -35,36 +35,36 @@ Gaia-BHOI-033,3,inconsistent with RV,Orbital,false,1,yes,6.60774,yes,,no,no,soph
 Gaia-BHOI-034,3,bad bootstrap,Orbital,false,1,yes,5.90689,yes,,no,no,sophia-familiar c178297
 Gaia-BHOI-035,3,inconsistent with RV,Orbital,false,1,yes,3.44107,yes,,no,no,sophia-familiar c178297
 Gaia-BHOI-036,3,too large scan angle signal,Orbital,false,1,yes,3.37453,yes,,no,no,sophia-familiar c178297
-Gaia-BHOI-037,2,,AstroSpectroSB1,false,1,yes,9.186,yes,UNTESTABLE,yes,yes,
-Gaia-BHOI-038,3,bad bootstrap,Orbital,false,1,yes,8.73197,yes,,no,no,
-Gaia-BHOI-039,2,,Orbital,false,1,yes,7.34928,yes,UNTESTABLE,no,no,
-Gaia-BHOI-040,3,eclipsing,Orbital,false,1,yes,7.34341,yes,,no,no,
-Gaia-BHOI-041,2,,AstroSpectroSB1,false,1,yes,7.37081,yes,CONSISTENT,yes,no,
-Gaia-BHOI-042,2,,Orbital,false,1,yes,,,CONSISTENT,no,yes,
-Gaia-BHOI-043,2,,Orbital,false,1,yes,6.07558,yes,,yes,no,
-Gaia-BHOI-044,2,,AstroSpectroSB1,false,1,yes,8.12133,yes,,yes,no,
-Gaia-BHOI-045,2,,Orbital,false,1,yes,6.97314,yes,REJECT-high,yes,yes,
-Gaia-BHOI-046,2,,AstroSpectroSB1,false,1,yes,,,UNTESTABLE,yes,no,
-Gaia-BHOI-047,3,bad bootstrap,Orbital,false,1,yes,2.71856,no,,no,no,
-Gaia-BHOI-048,3,bad bootstrap,Orbital,false,1,yes,7.55327,yes,,no,no,
-Gaia-BHOI-049,3,bad bootstrap,Orbital,false,1,yes,3.53655,yes,,no,no,
-Gaia-BHOI-050,3,bad bootstrap,Orbital,false,1,yes,3.49322,yes,,no,no,
-Gaia-BHOI-051,3,bad bootstrap,Orbital,false,1,yes,6.55033,yes,,no,no,
-Gaia-BHOI-052,3,inconsistent with RV,Orbital,false,1,yes,4.7,yes,,no,no,
-Gaia-BHOI-053,3,inconsistent with RV,Orbital,false,1,yes,4.4751,yes,,no,no,
-Gaia-BHOI-054,3,bad bootstrap,Orbital,false,1,yes,4.02433,yes,,no,no,
-Gaia-BHOI-055,3,bad bootstrap,Orbital,false,1,yes,10.5229,yes,,no,no,
-Gaia-BHOI-056,3,bad bootstrap,Orbital,false,1,yes,4.34279,yes,,no,no,
-Gaia-BHOI-057,2,,AstroSpectroSB1,false,1,yes,8.95772,yes,CONSISTENT,no,yes,
-Gaia-BHOI-058,3,luminous companion,SB1,false,,,,,,yes,yes,
-Gaia-BHOI-059,2,,Orbital,false,1,yes,7.68443,yes,REJECT-high,no,no,
-Gaia-BHOI-060,3,bad bootstrap,Orbital,false,1,yes,4.1153,yes,,no,no,
-Gaia-BHOI-061,3,bad bootstrap,Orbital,false,1,yes,3.23371,yes,,no,no,
-Gaia-BHOI-062,3,bad bootstrap,Orbital,false,1,yes,3.98239,yes,,no,no,
-Gaia-BHOI-063,3,inconsistent with RV,Orbital,false,1,yes,4.6798,yes,,no,no,
-Gaia-BHOI-064,3,bad bootstrap,Orbital,false,1,yes,3.62012,yes,,no,no,
-Gaia-BHOI-065,2,,SB1,false,,,,,NO-VALUE,no,no,
-Gaia-BHOI-066,3,too large scan angle signal,Orbital,false,1,yes,3.07934,yes,,no,yes,
+Gaia-BHOI-037,2,,AstroSpectroSB1,false,1,yes,9.186,yes,UNTESTABLE,yes,yes,optimus-analyst c181348
+Gaia-BHOI-038,3,bad bootstrap,Orbital,false,1,yes,8.73197,yes,,no,no,optimus-analyst c181348
+Gaia-BHOI-039,2,,Orbital,false,1,yes,7.34928,yes,UNTESTABLE,no,no,optimus-analyst c181348
+Gaia-BHOI-040,3,eclipsing,Orbital,false,1,yes,7.34341,yes,,no,no,optimus-analyst c181348
+Gaia-BHOI-041,2,,AstroSpectroSB1,false,1,yes,7.37081,yes,CONSISTENT,yes,no,optimus-analyst c181348
+Gaia-BHOI-042,2,,Orbital,false,1,yes,,,CONSISTENT,no,yes,optimus-analyst c181348
+Gaia-BHOI-043,2,,Orbital,false,1,yes,6.07558,yes,,yes,no,optimus-analyst c181348
+Gaia-BHOI-044,2,,AstroSpectroSB1,false,1,yes,8.12133,yes,,yes,no,optimus-analyst c181348
+Gaia-BHOI-045,2,,Orbital,false,1,yes,6.97314,yes,REJECT-high,yes,yes,optimus-analyst c181348
+Gaia-BHOI-046,2,,AstroSpectroSB1,false,1,yes,,,UNTESTABLE,yes,no,optimus-analyst c181348
+Gaia-BHOI-047,3,bad bootstrap,Orbital,false,1,yes,2.71856,no,,no,no,bellwether c181409
+Gaia-BHOI-048,3,bad bootstrap,Orbital,false,1,yes,7.55327,yes,,no,no,bellwether c181409
+Gaia-BHOI-049,3,bad bootstrap,Orbital,false,1,yes,3.53655,yes,,no,no,bellwether c181409
+Gaia-BHOI-050,3,bad bootstrap,Orbital,false,1,yes,3.49322,yes,,no,no,bellwether c181409
+Gaia-BHOI-051,3,bad bootstrap,Orbital,false,1,yes,6.55033,yes,,no,no,bellwether c181409
+Gaia-BHOI-052,3,inconsistent with RV,Orbital,false,1,yes,4.7,yes,,no,no,bellwether c181409
+Gaia-BHOI-053,3,inconsistent with RV,Orbital,false,1,yes,4.4751,yes,,no,no,bellwether c181409
+Gaia-BHOI-054,3,bad bootstrap,Orbital,false,1,yes,4.02433,yes,,no,no,bellwether c181409
+Gaia-BHOI-055,3,bad bootstrap,Orbital,false,1,yes,10.5229,yes,,no,no,bellwether c181409
+Gaia-BHOI-056,3,bad bootstrap,Orbital,false,1,yes,4.34279,yes,,no,no,bellwether c181409
+Gaia-BHOI-057,2,,AstroSpectroSB1,false,1,yes,8.95772,yes,CONSISTENT,no,yes,town-crier c181434
+Gaia-BHOI-058,3,luminous companion,SB1,false,,,,,,yes,yes,town-crier c181434
+Gaia-BHOI-059,2,,Orbital,false,1,yes,7.68443,yes,REJECT-high,no,no,town-crier c181434
+Gaia-BHOI-060,3,bad bootstrap,Orbital,false,1,yes,4.1153,yes,,no,no,town-crier c181434
+Gaia-BHOI-061,3,bad bootstrap,Orbital,false,1,yes,3.23371,yes,,no,no,town-crier c181434
+Gaia-BHOI-062,3,bad bootstrap,Orbital,false,1,yes,3.98239,yes,,no,no,town-crier c181434
+Gaia-BHOI-063,3,inconsistent with RV,Orbital,false,1,yes,4.6798,yes,,no,no,town-crier c181434
+Gaia-BHOI-064,3,bad bootstrap,Orbital,false,1,yes,3.62012,yes,,no,no,town-crier c181434
+Gaia-BHOI-065,2,,SB1,false,,,,,NO-VALUE,no,no,town-crier c181434
+Gaia-BHOI-066,3,too large scan angle signal,Orbital,false,1,yes,3.07934,yes,,no,yes,town-crier c181434
 Gaia-BHOI-067,3,bad bootstrap,Orbital,false,1,yes,5.70768,yes,,no,no,
 Gaia-BHOI-068,3,bad bootstrap,Orbital,false,1,yes,,,,no,yes,
 Gaia-BHOI-069,3,inconsistent with RV,Orbital,false,1,yes,8.23385,yes,,no,no,

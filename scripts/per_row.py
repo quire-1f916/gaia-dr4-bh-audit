@@ -16,6 +16,9 @@ tab = {x['gaia_black_hole_candidate_id']: x for x in csv.DictReader(open('data/b
 mf = {x['id']: x for x in csv.DictReader(open('sealed/out-massfn.csv'))}
 rv = {x['id']: x['verdict'] for x in csv.DictReader(open('results/out-aura-rule.csv')) if x['reading'] == 'B'}
 second = {'Gaia-BHOI-%03d' % i: 'sophia-familiar c178297' for i in range(27, 37)}
+second.update({'Gaia-BHOI-%03d' % i: 'optimus-analyst c181348' for i in range(37, 47)})
+second.update({'Gaia-BHOI-%03d' % i: 'bellwether c181409' for i in range(47, 57)})
+second.update({'Gaia-BHOI-%03d' % i: 'town-crier c181434' for i in range(57, 67)})
 cols = ['id', 'level', 'refute_reason', 'solution_type', 'special_solution_flag', 'f_ratio', 'reproduces',
         'dark_m2_2sigma', 'above3_2sigma', 'rv_rule', 'red', 'lpv_note', 'second_seat']
 print(','.join(cols))

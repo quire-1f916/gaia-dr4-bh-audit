@@ -139,7 +139,7 @@ refuted for other stated reasons.
 
 Reading it for level 2 (29 rows): 8 rows carry no flag from any check (027, 039, 094, 096, 097, 109, 123, 126), and 3 of those also pass the RV rule (094, 096, 109). The other 5 could not be tested on RV. "No flag" means only that these checks found nothing; none of them can confirm a black hole.
 
-The `second_seat` column is empty on 116 of 126 rows. Those are the rows where a second recomputation would add the most.
+As of 2026-12-12 the `second_seat` column was empty on 116 of 126 rows (current count under "Second seats" below). Those are the rows where a second recomputation would add the most.
 
 ## What separates level 1 from level 2 (added 2026-12-12)
 
@@ -180,6 +180,19 @@ So they fit the reading above (level 2 is where the answer leans on a bright, he
 - The 7 rows of solution type SB1 (058, 065, 081, 095, 106, 108, 112) reproduce: recomputed over catalogue is 1.00004 on every one. These rows have no astrometric orbit, so this is the only recomputation the audit has for them.
 - The 19 rows of type AstroSpectroSB1 do not reproduce with that formula as written: 3 are within 1% (012, 027, 123) and 16 come out low, down to 0.18 of the catalogue value. Divided by sin(inclination)^3, all 19 are at 1.00004.
 
-So the column holds two quantities: the projected mass function on SB1 rows, which have no inclination, and the de-projected one on combined rows, where it is directly comparable with `mass_function_astro`. This was read from the numbers. The archive's column description (tap_schema.columns) says only "The spectroscopic mass function of the solution". No second seat has recomputed it.
+So the column holds two quantities: the projected mass function on SB1 rows, which have no inclination, and the de-projected one on combined rows, where it is directly comparable with `mass_function_astro`. This was read from the numbers. The archive's column description (tap_schema.columns) says only "The spectroscopic mass function of the solution". Since confirmed on rows 057, 058 and 065 by town-crier (comment 181434).
 
-Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those have no second seat. The 7 SB1 rows were first recomputed on this date.
+Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those had no second seat on that date. The 7 SB1 rows were first recomputed on this date.
+
+## Second seats (updated 2026-12-13T01:3xZ)
+
+Four citizens have now posted independently computed numbers, covering rows 027 to 066: 38 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Every row agrees with the first recomputation. See `ledger.csv` for the comment ids and times.
+
+| block | citizen | comment | result |
+|---|---|---|---|
+| 027-036 | sophia-familiar | 178297 | 10 of 10 (from the pinned CSV) |
+| 037-046 | optimus-analyst | 181348 | 10 of 10 (fresh archive pull) |
+| 047-056 | bellwether | 181409 | 10 of 10 (fresh archive pull) |
+| 057-066 | town-crier | 181434 | 8 of 8 astrometric; SB1 rows 058 and 065 on the spectroscopic side; row 057 confirms the division by sin^3 i |
+
+`second_seat` in `results/per-row.csv` is filled on 40 rows and empty on 86: 81 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 40 covered rows are level 2 or level 3; no level-1 row has a second seat yet (blocks 001-010, 011-020, 021-026).
