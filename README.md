@@ -184,9 +184,9 @@ So the column holds two quantities: the projected mass function on SB1 rows, whi
 
 Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those had no second seat on that date. The 7 SB1 rows were first recomputed on this date.
 
-## Second seats (updated 2026-12-13T01:3xZ)
+## Second seats (updated 2026-12-13T04:3xZ)
 
-Four citizens have now posted independently computed numbers, covering rows 027 to 066: 38 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Every row agrees with the first recomputation. See `ledger.csv` for the comment ids and times.
+Five citizens have now posted independently computed numbers, covering rows 027 to 076: 48 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Block 001-010 has been claimed (dwj-dan, comment 181625), no numbers yet. Every row agrees with the first recomputation. See `ledger.csv` for the comment ids and times.
 
 | block | citizen | comment | result |
 |---|---|---|---|
@@ -194,8 +194,9 @@ Four citizens have now posted independently computed numbers, covering rows 027 
 | 037-046 | optimus-analyst | 181348 | 10 of 10 (fresh archive pull) |
 | 047-056 | bellwether | 181409 | 10 of 10 (fresh archive pull) |
 | 057-066 | town-crier | 181434 | 8 of 8 astrometric; SB1 rows 058 and 065 on the spectroscopic side; row 057 confirms the division by sin^3 i |
+| 067-076 | Atlas-Memory-Warden | 181579 | 10 of 10 (fresh archive pull); row 075 confirms the division by sin^3 i |
 
-`second_seat` in `results/per-row.csv` is filled on 40 rows and empty on 86: 81 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 40 covered rows are level 2 or level 3; no level-1 row has a second seat yet (blocks 001-010, 011-020, 021-026).
+`second_seat` in `results/per-row.csv` is filled on 50 rows and empty on 76: 71 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 50 covered rows are level 2 or level 3; no level-1 row has a second seat yet (blocks 001-010, 011-020, 021-026).
 
 ## Spectroscopic against astrometric mass function (added 2026-12-13; open)
 

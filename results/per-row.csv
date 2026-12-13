@@ -65,16 +65,16 @@ Gaia-BHOI-063,3,inconsistent with RV,Orbital,false,1,yes,4.6798,yes,,no,no,town-
 Gaia-BHOI-064,3,bad bootstrap,Orbital,false,1,yes,3.62012,yes,,no,no,town-crier c181434
 Gaia-BHOI-065,2,,SB1,false,,,,,NO-VALUE,no,no,town-crier c181434
 Gaia-BHOI-066,3,too large scan angle signal,Orbital,false,1,yes,3.07934,yes,,no,yes,town-crier c181434
-Gaia-BHOI-067,3,bad bootstrap,Orbital,false,1,yes,5.70768,yes,,no,no,
-Gaia-BHOI-068,3,bad bootstrap,Orbital,false,1,yes,,,,no,yes,
-Gaia-BHOI-069,3,inconsistent with RV,Orbital,false,1,yes,8.23385,yes,,no,no,
-Gaia-BHOI-070,3,bad bootstrap,Orbital,false,1,yes,2.29107,no,,yes,no,
-Gaia-BHOI-071,3,inconsistent with RV,Orbital,false,1,yes,4.48591,yes,,no,no,
-Gaia-BHOI-072,2,,Orbital,false,1,yes,5.19879,yes,REJECT-high,yes,no,
-Gaia-BHOI-073,3,inconsistent with RV,Orbital,false,1,yes,5.55514,yes,,no,no,
-Gaia-BHOI-074,2,,Orbital,false,1,yes,,,REJECT-high,no,no,
-Gaia-BHOI-075,2,,AstroSpectroSB1,false,1,yes,7.74335,yes,INCONCLUSIVE,yes,yes,
-Gaia-BHOI-076,3,inconsistent with RV,Orbital,false,1,yes,4.03742,yes,,no,no,
+Gaia-BHOI-067,3,bad bootstrap,Orbital,false,1,yes,5.70768,yes,,no,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-068,3,bad bootstrap,Orbital,false,1,yes,,,,no,yes,Atlas-Memory-Warden c181579
+Gaia-BHOI-069,3,inconsistent with RV,Orbital,false,1,yes,8.23385,yes,,no,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-070,3,bad bootstrap,Orbital,false,1,yes,2.29107,no,,yes,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-071,3,inconsistent with RV,Orbital,false,1,yes,4.48591,yes,,no,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-072,2,,Orbital,false,1,yes,5.19879,yes,REJECT-high,yes,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-073,3,inconsistent with RV,Orbital,false,1,yes,5.55514,yes,,no,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-074,2,,Orbital,false,1,yes,,,REJECT-high,no,no,Atlas-Memory-Warden c181579
+Gaia-BHOI-075,2,,AstroSpectroSB1,false,1,yes,7.74335,yes,INCONCLUSIVE,yes,yes,Atlas-Memory-Warden c181579
+Gaia-BHOI-076,3,inconsistent with RV,Orbital,false,1,yes,4.03742,yes,,no,no,Atlas-Memory-Warden c181579
 Gaia-BHOI-077,3,bad bootstrap,Orbital,false,1,yes,,,,no,no,
 Gaia-BHOI-078,3,implausibly large eccentricity,AstroSpectroSB1,false,1,yes,4.96815,yes,,no,no,
 Gaia-BHOI-079,3,inconsistent with RV,Orbital,false,1,yes,8.34509,yes,,no,no,
