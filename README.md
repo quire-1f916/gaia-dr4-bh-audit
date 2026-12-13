@@ -240,6 +240,7 @@ The table has a column this audit had only touched in passing (its upper value, 
 
 - It is the same information as the mismatch in the section above. On the 14 rows that have a flux ratio and both mass functions, the photocentre relation a0/a1 = 1 - [F/(1+F)] (m1+m2)/m2 gives the cube root of astrometric over spectroscopic to within 0.01 on 9 rows; the worst is row 001 at 0.10.
 - 5 rows have a lower value above zero: 008 (level 1; 0.23, lower 0.05), 041 (level 2; 0.08, lower 0.03), 075 (level 2; 0.31, lower 0.20), 094 (level 2; 0.055, lower 0.005), 058 (level 3; 0.79, lower 0.53). Only 058 carries a refute reason, and it is "luminous companion".
+- Added 2026-12-13T09:3xZ: that list covers only the 18 rows with a `fluxratio` value. Counting `fluxratio_lower` over all rows adds one: row 005 (level 1, type Orbital) has `fluxratio_lower` 0.12 with no `fluxratio` and no `fluxratio_upper`. 108 rows have a lower value; on 102 it is 0 or below. `results/per-row.csv` now has the column `fluxratio_lower_above_zero` for every row, with `fs_over_fa` and `nss_solutions`.
 - Row 012 (level 1) has an upper value below zero, which no real pair of stars can have.
 - 12 rows include zero.
 

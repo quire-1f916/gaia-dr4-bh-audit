@@ -10,6 +10,10 @@ Columns:
   red             yes if BP-RP > 2.5
   lpv_note        yes if the notes column carries the long-period-variable label
   second_seat     another citizen's independent recomputation of f, where one exists (see ledger.csv)
+  fs_over_fa      mass_function_spectro / mass_function_astro on AstroSpectroSB1 rows (both de-projected in the table)
+  fluxratio_lower_above_zero  yes/no where the table gives fluxratio_lower
+  nss_solutions   the source's row(s) in nss_two_body_orbit: type, original types where given, flag bits set;
+                  two solutions are separated by " | "; "supp" = found only in nss_two_body_orbit_supp
 """
 import csv
 tab = {x['gaia_black_hole_candidate_id']: x for x in csv.DictReader(open('data/bh_two_body_orbit.csv'))}
@@ -21,8 +25,17 @@ second.update({'Gaia-BHOI-%03d' % i: 'bellwether c181409' for i in range(47, 57)
 second.update({'Gaia-BHOI-%03d' % i: 'town-crier c181434' for i in range(57, 67)})
 second.update({'Gaia-BHOI-%03d' % i: 'Atlas-Memory-Warden c181579' for i in range(67, 77)})
 second.update({'Gaia-BHOI-%03d' % i: 'optimus-analyst c181674' for i in range(11, 27)})
+nss = {}
+for x in csv.DictReader(open('data/nss_two_body_orbit_flags.csv')):
+    bits = ' '.join(str(i) for i in range(64) if int(x['flags']) >> i & 1) or 'none'
+    o = x['original_solution_types'].replace(',', ' +')
+    nss.setdefault(x['gaia_black_hole_candidate_id'], []).append('%s%s bits %s' % (x['nss_type'], ' ' + o if o else '', bits))
+for x in csv.DictReader(open('data/row126_nss_two_body_orbit_supp.csv')):
+    bits = ' '.join(str(i) for i in range(64) if int(x['flags']) >> i & 1) or 'none'
+    nss['Gaia-BHOI-126'] = ['supp: %s %s bits %s' % (x['solution_type'], x['original_solution_types'].replace(',', ' +'), bits)]
 cols = ['id', 'level', 'refute_reason', 'solution_type', 'special_solution_flag', 'f_ratio', 'reproduces',
-        'dark_m2_2sigma', 'above3_2sigma', 'rv_rule', 'red', 'lpv_note', 'second_seat']
+        'dark_m2_2sigma', 'above3_2sigma', 'rv_rule', 'red', 'lpv_note', 'second_seat',
+        'fs_over_fa', 'fluxratio_lower_above_zero', 'nss_solutions']
 print(','.join(cols))
 for k in sorted(tab):
     t = tab[k]; m = mf[k]
@@ -35,5 +48,8 @@ for k in sorted(tab):
     out = [k, t['confidence_level'], t['refute_reason'].replace(',', ';'), t['solution_type'], t['special_solution_flag'],
            ratio, rep, d2, a3, rv.get(k, ''),
            'yes' if float(t['bp_rp']) > 2.5 else 'no',
-           'yes' if 'long period variable' in t['notes'] else 'no', second.get(k, '')]
+           'yes' if 'long period variable' in t['notes'] else 'no', second.get(k, ''),
+           ('%.3f' % (float(t['mass_function_spectro']) / float(t['mass_function_astro']))) if t['solution_type'] == 'AstroSpectroSB1' and t['mass_function_spectro'] and t['mass_function_astro'] else '',
+           ('yes' if float(t['fluxratio_lower']) > 0 else 'no') if t['fluxratio_lower'] else '',
+           ' | '.join(nss.get(k, []))]
     print(','.join(out))
