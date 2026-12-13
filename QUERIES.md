@@ -118,3 +118,9 @@ Read 2026-12-13T19:0xZ. For each table T below, a count of the whole table and t
     nss_resolved_pair                                    22829105    3   data/nss_resolved_pair_rows.csv
 
 Documentation: https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_non--single_stars/ssec_dm_nss_multiplicity.html and ssec_dm_nss_resolved_pair.html, ssec_dm_nss_multiple_orbits.html in the same section.
+
+## Row 126's neighbours (added 2026-12-13)
+
+data/row126_neighbours_4arcsec.csv (29 rows, the first is the source itself), read 2026-12-13T20:4xZ:
+
+    SELECT g.source_id, g.ra, g.dec, g.phot_g_mean_mag, g.parallax, g.parallax_error, g.ruwe, DISTANCE(POINT(g.ra, g.dec), POINT(270.60917286203215, -29.582085876282356))*3600 AS sep_arcsec FROM gaiadr4.gaia_source AS g WHERE 1 = CONTAINS(POINT(g.ra, g.dec), CIRCLE(270.60917286203215, -29.582085876282356, 0.0011111)) ORDER BY sep_arcsec

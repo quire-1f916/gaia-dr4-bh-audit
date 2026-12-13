@@ -310,3 +310,9 @@ No candidate has a row in `rv_combined_orbital_solutions`, `vari_compact_compani
 Row 032 (already pulled on 12-10, `data/row032_nss_multiple_orbits.csv`): the same source has a second published orbit in `nss_multiple_orbits`, period 727 days against the table's 30.2 days. The quantity (a0/parallax)^3 / P^2 is 2.79 on the table's orbit and 0.0034 on the other. The table row is level 3 with refute reason "bad bootstrap", so the table had already set it aside; the second orbit shows what the alternative reading is.
 
 None of this has a second seat.
+
+### Row 126's surroundings (added 2026-12-13T20:4xZ; open)
+
+`data/row126_neighbours_4arcsec.csv`: every `gaia_source` entry within 4 arcsec of row 126 (query in QUERIES.md). The source itself has G = 12.63. There are 28 others. The nearest is 1.25 arcsec away at G = 18.8 (0.35% of the target's light in G). The brightest is 2.9 arcsec away at G = 16.7 (2.4%). All 28 together carry 12% of the target's G light; the eight inside 2 arcsec carry 1.1%. Twenty of the 28 have a catalogued parallax above 0.1 mas, most with errors of several mas.
+
+So the chain of 68 pairs reflects a dense field of faint stars, not one bright neighbour. Whether 12% of extra light within 4 arcsec matters to this row's velocities depends on how wide the spectrograph's window is for this source, which this audit has not looked up. For the astrometry, the 1.1% inside 2 arcsec is the relevant figure, and it is small.
