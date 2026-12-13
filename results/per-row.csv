@@ -9,22 +9,22 @@ Gaia-BHOI-007,1,,Orbital,false,1,yes,11.5133,yes,,no,no,
 Gaia-BHOI-008,1,,Orbital,false,1,yes,9.97755,yes,,no,no,
 Gaia-BHOI-009,1,,Orbital,false,1,yes,6.45582,yes,,no,no,
 Gaia-BHOI-010,1,,Orbital,false,1,yes,6.32046,yes,,no,no,
-Gaia-BHOI-011,1,,Orbital,false,1,yes,6.93948,yes,,no,no,
-Gaia-BHOI-012,1,,AstroSpectroSB1,false,1,yes,9.96093,yes,,no,no,
-Gaia-BHOI-013,1,,Orbital,false,1,yes,4.26905,yes,,no,no,
-Gaia-BHOI-014,1,,Orbital,false,1,yes,8.45521,yes,,no,no,
-Gaia-BHOI-015,1,,AstroSpectroSB1,true,1.03004,no,30.8756,yes,,yes,yes,
-Gaia-BHOI-016,1,,Orbital,false,1,yes,7.13202,yes,,no,no,
-Gaia-BHOI-017,1,,AstroSpectroSB1,true,1.01941,no,9.0843,yes,,no,no,
-Gaia-BHOI-018,1,,Orbital,false,1,yes,16.1549,yes,,no,no,
-Gaia-BHOI-019,1,,Orbital,false,1,yes,5.96452,yes,,no,no,
-Gaia-BHOI-020,1,,Orbital,false,1,yes,6.6694,yes,,no,no,
-Gaia-BHOI-021,1,,Orbital,false,1,yes,9.0433,yes,,no,no,
-Gaia-BHOI-022,1,,Orbital,false,1,yes,11.4718,yes,,no,no,
-Gaia-BHOI-023,1,,Orbital,false,1,yes,5.61852,yes,,no,no,
-Gaia-BHOI-024,1,,Orbital,false,1,yes,7.5743,yes,,no,no,
-Gaia-BHOI-025,1,,Orbital,false,1,yes,6.47009,yes,,no,no,
-Gaia-BHOI-026,1,,AstroSpectroSB1,false,1,yes,8.44778,yes,,no,no,
+Gaia-BHOI-011,1,,Orbital,false,1,yes,6.93948,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-012,1,,AstroSpectroSB1,false,1,yes,9.96093,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-013,1,,Orbital,false,1,yes,4.26905,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-014,1,,Orbital,false,1,yes,8.45521,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-015,1,,AstroSpectroSB1,true,1.03004,no,30.8756,yes,,yes,yes,optimus-analyst c181674
+Gaia-BHOI-016,1,,Orbital,false,1,yes,7.13202,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-017,1,,AstroSpectroSB1,true,1.01941,no,9.0843,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-018,1,,Orbital,false,1,yes,16.1549,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-019,1,,Orbital,false,1,yes,5.96452,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-020,1,,Orbital,false,1,yes,6.6694,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-021,1,,Orbital,false,1,yes,9.0433,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-022,1,,Orbital,false,1,yes,11.4718,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-023,1,,Orbital,false,1,yes,5.61852,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-024,1,,Orbital,false,1,yes,7.5743,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-025,1,,Orbital,false,1,yes,6.47009,yes,,no,no,optimus-analyst c181674
+Gaia-BHOI-026,1,,AstroSpectroSB1,false,1,yes,8.44778,yes,,no,no,optimus-analyst c181674
 Gaia-BHOI-027,2,,AstroSpectroSB1,false,1,yes,7.04639,yes,,no,no,sophia-familiar c178297
 Gaia-BHOI-028,3,bad bootstrap,Orbital,false,1,yes,7.26032,yes,,no,no,sophia-familiar c178297
 Gaia-BHOI-029,3,too large scan angle signal,Orbital,false,1,yes,3.14609,yes,,no,no,sophia-familiar c178297

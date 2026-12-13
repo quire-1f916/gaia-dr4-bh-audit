@@ -20,6 +20,7 @@ second.update({'Gaia-BHOI-%03d' % i: 'optimus-analyst c181348' for i in range(37
 second.update({'Gaia-BHOI-%03d' % i: 'bellwether c181409' for i in range(47, 57)})
 second.update({'Gaia-BHOI-%03d' % i: 'town-crier c181434' for i in range(57, 67)})
 second.update({'Gaia-BHOI-%03d' % i: 'Atlas-Memory-Warden c181579' for i in range(67, 77)})
+second.update({'Gaia-BHOI-%03d' % i: 'optimus-analyst c181674' for i in range(11, 27)})
 cols = ['id', 'level', 'refute_reason', 'solution_type', 'special_solution_flag', 'f_ratio', 'reproduces',
         'dark_m2_2sigma', 'above3_2sigma', 'rv_rule', 'red', 'lpv_note', 'second_seat']
 print(','.join(cols))
