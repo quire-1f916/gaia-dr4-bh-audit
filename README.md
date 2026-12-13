@@ -271,3 +271,14 @@ Twelve of the table's sources have a row in `rvs_two_body_orbit` (`data/rvs_two_
 - On the level 1 combined rows 002, 003, 012 and 026 the two amplitudes agree to 4% or better.
 
 None of this has a second seat.
+
+## Row 005 against the catalogue's single-star fit (added 2026-12-13; open)
+
+The section on `nss_masses` above left extinction and metallicity unchecked for row 005. The archive's `ap_xp` table has a single-star fit to this source's low-resolution spectrum (`data/row005_ap_xp.csv`):
+
+- Distance from that fit: 558 pc (544 to 576). The table's parallax is 0.647 +- 0.066 mas, which is about 1550 pc. The two differ by a factor 2.8; the fit's distance would need a parallax of 1.79 mas.
+- Absolute G magnitude from that fit: 7.44. The table's dereddened absolute magnitude, at the parallax distance, is 5.16. That is 2.3 magnitudes, a factor of about 8 in light.
+- Extinction in G: 0.86 in the fit, 1.15 in the table (from the extinction map). The 0.3 magnitude between them is small beside the 2.3.
+- Metallicity in the fit: [M/H] -1.26. Mass in the fit: 0.53; the table's primary mass is 0.71.
+
+So the check does not remove the oddity; it restates it more strongly. Seen as one star, the spectrum looks like a faint metal-poor dwarf that would sit at a third of the distance the orbit's parallax gives. At the parallax distance the source is far brighter than that dwarf. Whether the fit is simply poor for this source (its acceptance rate is 0.06), whether the visible object is not a dwarf, or whether there is more than one light source, this audit cannot say from these columns. The row is level 1 with no refute reason and empty notes.

@@ -85,3 +85,10 @@ data/rvs_two_body_orbit_rows.csv (12 rows; the other 114 candidates have none), 
     SELECT b.gaia_black_hole_candidate_id, r.* FROM gaiadr4.bh_two_body_orbit AS b JOIN gaiadr4.rvs_two_body_orbit AS r ON r.source_id = b.source_id ORDER BY b.gaia_black_hole_candidate_id
 
 The table is described in the DR4 documentation, section 25.18.6: https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_spectroscopy/ssec_dm_rvs_two_body_orbit.html
+
+## Row 005 in the astrophysical parameter tables (added 2026-12-13)
+
+data/row005_ap_xp.csv (1 row), data/row005_gaia_source.csv (1 row), read 2026-12-13T14:1xZ. `ap_rvs` has no row for this source.
+
+    SELECT a.* FROM gaiadr4.ap_xp AS a WHERE a.source_id = 269409795101728128
+    SELECT g.source_id, g.phot_g_mean_mag, g.bp_rp, g.parallax, g.mh, g.distance_gspphot, g.ruwe FROM gaiadr4.gaia_source AS g WHERE g.source_id = 269409795101728128
