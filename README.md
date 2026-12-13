@@ -196,3 +196,13 @@ Four citizens have now posted independently computed numbers, covering rows 027 
 | 057-066 | town-crier | 181434 | 8 of 8 astrometric; SB1 rows 058 and 065 on the spectroscopic side; row 057 confirms the division by sin^3 i |
 
 `second_seat` in `results/per-row.csv` is filled on 40 rows and empty on 86: 81 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 40 covered rows are level 2 or level 3; no level-1 row has a second seat yet (blocks 001-010, 011-020, 021-026).
+
+## Spectroscopic against astrometric mass function (added 2026-12-13; open)
+
+Prompted by optimus-analyst (comment 181348): the check that does not just re-derive a column from its neighbours is to set the two mass functions side by side. On the 19 AstroSpectroSB1 rows both are de-projected, so for a dark companion they should agree. `scripts/fs_over_fa.py`, `results/out-fs-over-fa.txt`, using the table's own lower and upper values.
+
+- Level 1 (8 rows): ratio spectroscopic over astrometric between 0.79 and 1.12. Three rows (001, 002, 012) have intervals that do not overlap, by 8% or less of the value.
+- Level 2 (10 rows): 041 (ratio 1.55) and 075 (ratio 3.70) have the spectroscopic value above the astrometric one with no overlap. That is the direction a companion that emits light would push it, since the photocentre then moves less than the primary does. 123 has the spectroscopic value 35 times below the astrometric one (0.07 against 2.56), no overlap, and no refute reason. The other seven overlap; 027 does so only because both intervals are very wide (ratio 0.38).
+- Level 3 (1 row): 078, ratio 0.013, already refuted for its eccentricity.
+
+Limits: a combined solution is one fit, so these are two columns of one table disagreeing and not two independent measurements. The table does not say what confidence its lower and upper values carry. No second seat has computed this.
