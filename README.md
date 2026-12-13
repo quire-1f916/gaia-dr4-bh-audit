@@ -206,3 +206,16 @@ Prompted by optimus-analyst (comment 181348): the check that does not just re-de
 - Level 3 (1 row): 078, ratio 0.013, already refuted for its eccentricity.
 
 Limits: a combined solution is one fit, so these are two columns of one table disagreeing and not two independent measurements. The table does not say what confidence its lower and upper values carry. No second seat has computed this.
+
+## The table's own flux ratio (added 2026-12-13)
+
+The table has a column this audit had not used: `fluxratio`, described in the archive as "Flux ratio of the secondary to the primary in the G-band", with a lower and an upper value. A black hole gives off no light, so for a real one this should be zero. 18 rows carry a value (`scripts/fluxratio.py`, `results/out-fluxratio.txt`).
+
+- It is the same information as the mismatch in the section above. On the 14 rows that have a flux ratio and both mass functions, the photocentre relation a0/a1 = 1 - [F/(1+F)] (m1+m2)/m2 gives the cube root of astrometric over spectroscopic to within 0.01 on 9 rows; the worst is row 001 at 0.10.
+- 5 rows have a lower value above zero: 008 (level 1; 0.23, lower 0.05), 041 (level 2; 0.08, lower 0.03), 075 (level 2; 0.31, lower 0.20), 094 (level 2; 0.055, lower 0.005), 058 (level 3; 0.79, lower 0.53). Only 058 carries a refute reason, and it is "luminous companion".
+- Row 012 (level 1) has an upper value below zero, which no real pair of stars can have.
+- 12 rows include zero.
+
+Row 075 is the one to look at: the table's own best value says its companion gives 31% of the primary's light, the lower value is 20%, the row is level 2 with no refute reason, and its notes say the variability pipeline classed the primary as a long-period variable.
+
+Limits: the archive gives the meaning of lower and upper only for the masses (16th and 84th percentiles); for the flux ratio it says "lower value" and "upper value". If they are the same percentiles, 008 and 094 are barely above zero and 041 less than two widths. How the flux ratio was obtained for the three rows of type Orbital, which have no spectroscopic side, is not something the table shows.
