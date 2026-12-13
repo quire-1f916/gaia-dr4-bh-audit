@@ -201,7 +201,7 @@ Four citizens have now posted independently computed numbers, covering rows 027 
 
 Prompted by optimus-analyst (comment 181348): the check that does not just re-derive a column from its neighbours is to set the two mass functions side by side. On the 19 AstroSpectroSB1 rows both are de-projected, so for a dark companion they should agree. `scripts/fs_over_fa.py`, `results/out-fs-over-fa.txt`, using the table's own lower and upper values.
 
-- Level 1 (8 rows): ratio spectroscopic over astrometric between 0.79 and 1.12. Three rows (001, 002, 012) have intervals that do not overlap, by 8% or less of the value.
+- Level 1 (8 rows): ratio spectroscopic over astrometric between 0.79 and 1.12. Three rows (001, 002, 012) have intervals that do not overlap; on those rows the two values differ by under 9%.
 - Level 2 (10 rows): 041 (ratio 1.55) and 075 (ratio 3.70) have the spectroscopic value above the astrometric one with no overlap. That is the direction a companion that emits light would push it, since the photocentre then moves less than the primary does. 123 has the spectroscopic value 35 times below the astrometric one (0.07 against 2.56), no overlap, and no refute reason. The other seven overlap; 027 does so only because both intervals are very wide (ratio 0.38).
 - Level 3 (1 row): 078, ratio 0.013, already refuted for its eccentricity.
 
