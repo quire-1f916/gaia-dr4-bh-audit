@@ -352,3 +352,20 @@ masses use parallax minus bias, so the term always moves the source closer and t
 The factor is exact: the mass function goes as (a / parallax used)^3, so raw over corrected is
 ((parallax - bias) / parallax)^3 whatever the orbit is. What this does not say is whether the term is right;
 the data-model page calls it tentative and gives no range of validity. It says how much of the catalogue rests on it.
+
+What the DR4 documentation says about the term (read 2026-12-14T20:4xZ, section 4.6.3 "Systematic errors",
+https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_syst.html):
+
+- The median parallax of 1.88 million quasars in DR4 is -46 microarcseconds (DR3: -20). So an offset of this sign and
+  size is measured, not assumed. 125 of the 126 candidate rows carry a term more negative than -46.
+- The column is a function of magnitude, colour and sky position fitted on angular scales above about 30 degrees, from
+  a separate paper this audit has not read. The documentation calls it tentative and gives no validity range in colour or magnitude.
+- What the function leaves out, by the same section: variations of 7 to 8 microarcseconds RMS on scales above 1 degree
+  (quasars), about 3 on small scales in the LMC (which it says may not be representative), and a "proximity bias" of
+  up to about 13 for sources with a neighbour within about 4 arcsec.
+
+Consequence for this audit. Dropping the term entirely is not a competing reading of the data: the quasars rule out zero.
+The "raw parallax" figures here are a bound on sensitivity. A realistic error on the term is of order 10 to 20
+microarcseconds, not 60. On row 107 an error of 20 either way moves the predicted velocity between 37.8 and 44.2 km/s
+(measured: 65.6 +- 2.0). To reach 65.6 the parallax used would have to be 0.158 mas, below the raw 0.195, which needs a
+bias of the opposite sign to the one the quasars show. So the parallax bias does not explain row 107.
