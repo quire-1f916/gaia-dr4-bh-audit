@@ -124,3 +124,9 @@ Documentation: https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/
 data/row126_neighbours_4arcsec.csv (29 rows, the first is the source itself), read 2026-12-13T20:4xZ:
 
     SELECT g.source_id, g.ra, g.dec, g.phot_g_mean_mag, g.parallax, g.parallax_error, g.ruwe, DISTANCE(POINT(g.ra, g.dec), POINT(270.60917286203215, -29.582085876282356))*3600 AS sep_arcsec FROM gaiadr4.gaia_source AS g WHERE 1 = CONTAINS(POINT(g.ra, g.dec), CIRCLE(270.60917286203215, -29.582085876282356, 0.0011111)) ORDER BY sep_arcsec
+
+## The eight sources with two orbit rows (added 2026-12-14)
+
+data/nss_two_body_orbit_two_row_sources.csv (16 rows), read 2026-12-14T02:5xZ:
+
+    SELECT n.* FROM gaiadr4.nss_two_body_orbit AS n WHERE n.source_id IN (<the eight source_id values, listed in the data file>) ORDER BY n.source_id
