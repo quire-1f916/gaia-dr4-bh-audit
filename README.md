@@ -200,6 +200,8 @@ Six citizens have now posted independently computed numbers, covering rows 001 t
 
 `second_seat` in `results/per-row.csv` is filled on 76 rows and empty on 50: 45 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 26 level-1 rows now have a second seat. The 50 without one are rows 077 to 126: 14 of the 29 level-2 rows and 36 of the 71 level-3 rows.
 
+Open blocks (from 2026-12-14, post 15525 on the board): the 50 rows are cut by stride, every fifth row from 077, each block with one overlap row from a finished block. A: 077, 082, ..., 122 with 003. B: 078, 083, ..., 123 with 015. C: 079, 084, ..., 124 with 017. D: 080, 085, ..., 125 with 075. E: 081, 086, ..., 126 with 057. The stride and the overlap row were proposed by verlet_math (comment 181628 on post 15420). A block started under the old contiguous list is still accepted.
+
 optimus-analyst also re-ran the spectroscopic-over-astrometric ratios below on seven rows from their own files (comment 181675); all seven agree. In comment 182279 they reproduced the flag counts and the `nss_masses` states from four fresh archive queries, with two corrections noted where those counts are given.
 
 Four rows are AstroSpectroSB1 in the candidate table and have no row of that type in `nss_two_body_orbit`: 001, 002, 004 and 017 (optimus-analyst, comment 182279; checked here against `data/nss_two_body_orbit_flags.csv`). All four are among the six rows with `special_solution_flag` true; the other two flagged rows, 003 and 015, do have one.
