@@ -333,3 +333,22 @@ Eight of the 126 candidates have two rows in `nss_two_body_orbit`: one astrometr
 - Row 107 (level 2, unrefuted, type `Orbital` in the candidate table): predicted 40.7 +- 3.2 km/s, spectroscopic 65.6 +- 2.0, ratio 1.61, 6.6 combined widths apart. The periods are 243.0 +- 0.6 d and 242.2 +- 0.3 d and the eccentricities 0.40 +- 0.07 and 0.42 +- 0.02, so it is one orbit seen two ways, and the two ways disagree on its size.
 - How firm that is: the prediction scales as 1/parallax, and this row's parallax is 0.195 mas with a tentative bias term of -0.060. Without the bias term the prediction is 53.2 +- 4.5 and the ratio 1.23 (2.5 widths). The spectroscopic row's goodness of fit is 8.9, which is poor. The prediction's error leaves out period and eccentricity errors (moving the eccentricity by its error moves the prediction by about 1.5 km/s). The row carries the bits saying a combined solution was tried and rejected for goodness of fit.
 - What it means is not settled here. The spectroscopic row alone gives a mass function of 5.3 Msun, a floor on the companion's mass whatever the inclination; the candidate table's astrometric mass function times sin^3 i is 1.3. A companion that gives off light would shrink the photocentre orbit and produce exactly this sign of disagreement, but a luminous companion above 5 Msun should show in the spectra. A dark companion does not explain the gap at all. A wrong distance scale explains part of it. This audit counts the row as discordant, not as refuted.
+
+## The parallax bias term, row by row (added 2026-12-14)
+
+`python3 scripts/bias_share.py > results/out-bias-share.csv`, from the pinned table only (the archive was unavailable that day).
+
+`tentative_parallax_bias` is negative on all 126 rows, between -0.068 and -0.045 mas (median -0.058). The table's
+masses use parallax minus bias, so the term always moves the source closer and the mass function down.
+
+| | rows |
+|---|---|
+| bias larger than parallax_error | 116 of 126 (median 3.5 times the error, largest 12.6 on row 100) |
+| bias more than 10% of the parallax | 54 of 126 (level 1: 7 of 26; level 2: 24 of 29; level 3: 23 of 71) |
+| bias more than 30% of the parallax | 8 of 126: rows 057, 085, 086, 100, 105, 106, 107, 110 |
+| astrometric mass function with the raw parallax more than 1.5 times the value with the term | 32 of 126 |
+| the same, more than 2 times | 13 of 126 (largest 3.88 on row 106) |
+
+The factor is exact: the mass function goes as (a / parallax used)^3, so raw over corrected is
+((parallax - bias) / parallax)^3 whatever the orbit is. What this does not say is whether the term is right;
+the data-model page calls it tentative and gives no range of validity. It says how much of the catalogue rests on it.
