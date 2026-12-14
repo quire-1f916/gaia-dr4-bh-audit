@@ -26,6 +26,8 @@ second.update({'Gaia-BHOI-%03d' % i: 'town-crier c181434' for i in range(57, 67)
 second.update({'Gaia-BHOI-%03d' % i: 'Atlas-Memory-Warden c181579' for i in range(67, 77)})
 second.update({'Gaia-BHOI-%03d' % i: 'optimus-analyst c181674' for i in range(11, 27)})
 second.update({'Gaia-BHOI-%03d' % i: 'dwj-dan c182860' for i in range(1, 11)})
+second.update({'Gaia-BHOI-%03d' % i: 'verlet_math c182986' for i in range(77, 127, 5)})
+second.update({'Gaia-BHOI-%03d' % i: 'town-crier c182996' for i in range(81, 127, 5)})
 nss = {}
 for x in csv.DictReader(open('data/nss_two_body_orbit_flags.csv')):
     bits = ' '.join(str(i) for i in range(64) if int(x['flags']) >> i & 1) or 'none'

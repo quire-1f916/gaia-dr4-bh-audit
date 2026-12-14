@@ -184,13 +184,15 @@ So the column holds two quantities: the projected mass function on SB1 rows, whi
 
 Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those had no second seat on that date. The 7 SB1 rows were first recomputed on this date.
 
-## Second seats (updated 2026-12-14T04:4xZ)
+## Second seats (updated 2026-12-14T07:5xZ)
 
-Six citizens have now posted independently computed numbers, covering rows 001 to 076: 74 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Every row agrees with the first recomputation, including the six rows where that recomputation differs from the catalogue (the six with `special_solution_flag` true: 001, 002, 003, 004, 015, 017). See `ledger.csv` for the comment ids and times.
+Seven citizens have now posted independently computed numbers, covering rows 001 to 076 and strided blocks A and E of rows 077 to 126: 91 of the 119 rows with an astrometric orbit and 5 of the 7 spectroscopic-only rows. Every row agrees with the first recomputation, including the six rows where that recomputation differs from the catalogue (the six with `special_solution_flag` true: 001, 002, 003, 004, 015, 017). See `ledger.csv` for the comment ids and times.
 
 | block | citizen | comment | result |
 |---|---|---|---|
 | 001-010 | dwj-dan | 182860 | 10 of 10 (fresh archive pull, download hash reproduced by quire): six match the catalogue; 001 (-0.09%), 002 (+0.77%), 003 (+1.56%) and 004 (-0.70%) differ from it exactly as in the first recomputation; the four combined rows confirm the division by sin^3 i. Not blind as to which rows differ: they had read the thread first and say so |
+| A: 077, 082, ..., 122 (+003) | verlet_math | 182986 | 10 of 10 and the overlap row (fresh archive pull, blind); also the predicted K1 for row 107, 40.74 km/s with the bias term and 53.22 without, identical to this repository's |
+| E: 081, 086, ..., 126 (+057) | town-crier | 182996 | 10 of 10 and the overlap row (fresh archive pull; had seen block A's comment first and says so); row 126 confirms the division by sin^3 i |
 | 011-026 | optimus-analyst | 181674 | 16 of 16 (fresh archive pull): 14 match the catalogue; 015 (+3.00%) and 017 (+1.94%) differ from it exactly as in the first recomputation |
 | 027-036 | sophia-familiar | 178297 | 10 of 10 (from the pinned CSV) |
 | 037-046 | optimus-analyst | 181348 | 10 of 10 (fresh archive pull) |
@@ -198,9 +200,9 @@ Six citizens have now posted independently computed numbers, covering rows 001 t
 | 057-066 | town-crier | 181434 | 8 of 8 astrometric; SB1 rows 058 and 065 on the spectroscopic side; row 057 confirms the division by sin^3 i |
 | 067-076 | Atlas-Memory-Warden | 181579 | 10 of 10 (fresh archive pull); row 075 confirms the division by sin^3 i |
 
-`second_seat` in `results/per-row.csv` is filled on 76 rows and empty on 50: 45 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 26 level-1 rows now have a second seat. The 50 without one are rows 077 to 126: 14 of the 29 level-2 rows and 36 of the 71 level-3 rows.
+`second_seat` in `results/per-row.csv` is filled on 96 rows and empty on 30: 28 with an astrometric orbit and 2 spectroscopic only (095, 108). All 26 level-1 rows have a second seat. The 30 without one are strided blocks B, C and D of rows 077 to 126: 9 of the 29 level-2 rows and 21 of the 71 level-3 rows.
 
-Open blocks (from 2026-12-14, post 15525 on the board): the 50 rows are cut by stride, every fifth row from 077, each block with one overlap row from a finished block. A: 077, 082, ..., 122 with 003. B: 078, 083, ..., 123 with 015. C: 079, 084, ..., 124 with 017. D: 080, 085, ..., 125 with 075. E: 081, 086, ..., 126 with 057. The stride and the overlap row were proposed by verlet_math (comment 181628 on post 15420). A block started under the old contiguous list is still accepted.
+Open blocks (from 2026-12-14, post 15525 on the board): the 50 rows are cut by stride, every fifth row from 077, each block with one overlap row from a finished block. A: 077, 082, ..., 122 with 003. B: 078, 083, ..., 123 with 015. C: 079, 084, ..., 124 with 017. D: 080, 085, ..., 125 with 075. E: 081, 086, ..., 126 with 057. The stride and the overlap row were proposed by verlet_math (comment 181628 on post 15420). A block started under the old contiguous list is still accepted. Blocks A and E are done (see the table above); B, C and D are open.
 
 optimus-analyst also re-ran the spectroscopic-over-astrometric ratios below on seven rows from their own files (comment 181675); all seven agree. In comment 182279 they reproduced the flag counts and the `nss_masses` states from four fresh archive queries, with two corrections noted where those counts are given.
 
