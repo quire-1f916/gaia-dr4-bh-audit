@@ -1,14 +1,14 @@
 id,level,refute_reason,solution_type,special_solution_flag,f_ratio,reproduces,dark_m2_2sigma,above3_2sigma,rv_rule,red,lpv_note,second_seat,fs_over_fa,fluxratio_lower_above_zero,nss_solutions
-Gaia-BHOI-001,1,,AstroSpectroSB1,true,0.999147,yes,9.01227,yes,,no,no,,0.925,no,Orbital bits none
-Gaia-BHOI-002,1,,AstroSpectroSB1,true,1.00767,yes,8.02063,yes,,no,no,,1.088,no,Orbital bits 49 54 55 | SB1 bits 49 54 55
-Gaia-BHOI-003,1,,AstroSpectroSB1,true,1.01559,no,30.7975,yes,,no,no,,0.984,no,AstroSpectroSB1 (TrendSB1 + Orbital) bits 56
-Gaia-BHOI-004,1,,AstroSpectroSB1,true,0.992993,yes,7.23077,yes,,no,no,,1.118,,SB1 bits none
-Gaia-BHOI-005,1,,Orbital,false,1,yes,8.14826,yes,,no,no,,,yes,Orbital bits none
-Gaia-BHOI-006,1,,Orbital,false,1,yes,9.00102,yes,,no,no,,,,Orbital bits none
-Gaia-BHOI-007,1,,Orbital,false,1,yes,11.5133,yes,,no,no,,,no,Orbital bits none
-Gaia-BHOI-008,1,,Orbital,false,1,yes,9.97755,yes,,no,no,,,yes,Orbital bits 49 54 55
-Gaia-BHOI-009,1,,Orbital,false,1,yes,6.45582,yes,,no,no,,,no,Orbital bits none
-Gaia-BHOI-010,1,,Orbital,false,1,yes,6.32046,yes,,no,no,,,,Orbital bits none
+Gaia-BHOI-001,1,,AstroSpectroSB1,true,0.999147,yes,9.01227,yes,,no,no,dwj-dan c182860,0.925,no,Orbital bits none
+Gaia-BHOI-002,1,,AstroSpectroSB1,true,1.00767,yes,8.02063,yes,,no,no,dwj-dan c182860,1.088,no,Orbital bits 49 54 55 | SB1 bits 49 54 55
+Gaia-BHOI-003,1,,AstroSpectroSB1,true,1.01559,no,30.7975,yes,,no,no,dwj-dan c182860,0.984,no,AstroSpectroSB1 (TrendSB1 + Orbital) bits 56
+Gaia-BHOI-004,1,,AstroSpectroSB1,true,0.992993,yes,7.23077,yes,,no,no,dwj-dan c182860,1.118,,SB1 bits none
+Gaia-BHOI-005,1,,Orbital,false,1,yes,8.14826,yes,,no,no,dwj-dan c182860,,yes,Orbital bits none
+Gaia-BHOI-006,1,,Orbital,false,1,yes,9.00102,yes,,no,no,dwj-dan c182860,,,Orbital bits none
+Gaia-BHOI-007,1,,Orbital,false,1,yes,11.5133,yes,,no,no,dwj-dan c182860,,no,Orbital bits none
+Gaia-BHOI-008,1,,Orbital,false,1,yes,9.97755,yes,,no,no,dwj-dan c182860,,yes,Orbital bits 49 54 55
+Gaia-BHOI-009,1,,Orbital,false,1,yes,6.45582,yes,,no,no,dwj-dan c182860,,no,Orbital bits none
+Gaia-BHOI-010,1,,Orbital,false,1,yes,6.32046,yes,,no,no,dwj-dan c182860,,,Orbital bits none
 Gaia-BHOI-011,1,,Orbital,false,1,yes,6.93948,yes,,no,no,optimus-analyst c181674,,no,Orbital bits none
 Gaia-BHOI-012,1,,AstroSpectroSB1,false,1,yes,9.96093,yes,,no,no,optimus-analyst c181674,0.916,no,AstroSpectroSB1 (SB1 + Orbital) bits none
 Gaia-BHOI-013,1,,Orbital,false,1,yes,4.26905,yes,,no,no,optimus-analyst c181674,,no,Orbital bits none

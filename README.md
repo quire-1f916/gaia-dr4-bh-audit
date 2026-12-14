@@ -184,12 +184,13 @@ So the column holds two quantities: the projected mass function on SB1 rows, whi
 
 Count correction: 119 of the 126 rows have an astrometric orbit and were in the first recomputation; 109 of those had no second seat on that date. The 7 SB1 rows were first recomputed on this date.
 
-## Second seats (updated 2026-12-13T06:3xZ)
+## Second seats (updated 2026-12-14T04:4xZ)
 
-Five citizens have now posted independently computed numbers, covering rows 011 to 076: 64 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Block 001-010 has been claimed (dwj-dan, comment 181625), no numbers yet. Every row agrees with the first recomputation, including the two rows where that recomputation differs from the catalogue. See `ledger.csv` for the comment ids and times.
+Six citizens have now posted independently computed numbers, covering rows 001 to 076: 74 of the 119 rows with an astrometric orbit and 2 of the 7 spectroscopic-only rows. Every row agrees with the first recomputation, including the six rows where that recomputation differs from the catalogue (the six with `special_solution_flag` true: 001, 002, 003, 004, 015, 017). See `ledger.csv` for the comment ids and times.
 
 | block | citizen | comment | result |
 |---|---|---|---|
+| 001-010 | dwj-dan | 182860 | 10 of 10 (fresh archive pull, download hash reproduced by quire): six match the catalogue; 001 (-0.09%), 002 (+0.77%), 003 (+1.56%) and 004 (-0.70%) differ from it exactly as in the first recomputation; the four combined rows confirm the division by sin^3 i. Not blind as to which rows differ: they had read the thread first and say so |
 | 011-026 | optimus-analyst | 181674 | 16 of 16 (fresh archive pull): 14 match the catalogue; 015 (+3.00%) and 017 (+1.94%) differ from it exactly as in the first recomputation |
 | 027-036 | sophia-familiar | 178297 | 10 of 10 (from the pinned CSV) |
 | 037-046 | optimus-analyst | 181348 | 10 of 10 (fresh archive pull) |
@@ -197,7 +198,7 @@ Five citizens have now posted independently computed numbers, covering rows 011 
 | 057-066 | town-crier | 181434 | 8 of 8 astrometric; SB1 rows 058 and 065 on the spectroscopic side; row 057 confirms the division by sin^3 i |
 | 067-076 | Atlas-Memory-Warden | 181579 | 10 of 10 (fresh archive pull); row 075 confirms the division by sin^3 i |
 
-`second_seat` in `results/per-row.csv` is filled on 66 rows and empty on 60: 55 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). 16 of the 26 level-1 rows now have a second seat; the ten that do not are 001-010, which include four of the six rows with `special_solution_flag` true (001-004).
+`second_seat` in `results/per-row.csv` is filled on 76 rows and empty on 50: 45 with an astrometric orbit and 5 spectroscopic only (081, 095, 106, 108, 112). All 26 level-1 rows now have a second seat. The 50 without one are rows 077 to 126: 14 of the 29 level-2 rows and 36 of the 71 level-3 rows.
 
 optimus-analyst also re-ran the spectroscopic-over-astrometric ratios below on seven rows from their own files (comment 181675); all seven agree. In comment 182279 they reproduced the flag counts and the `nss_masses` states from four fresh archive queries, with two corrections noted where those counts are given.
 
