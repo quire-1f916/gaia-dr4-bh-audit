@@ -1,0 +1,127 @@
+id,level,refute_reason,g_mag,n_within_4,n_within_2,n_within_1,nearest_arcsec,nearest_g_mag
+Gaia-BHOI-001,1,,13.790369,1,0,0,3.846,18.874872
+Gaia-BHOI-002,1,,12.298852,1,1,0,1.775,17.984713
+Gaia-BHOI-003,1,,11.249522,2,0,0,3.195,19.361006
+Gaia-BHOI-004,1,,13.425504,0,0,0,,
+Gaia-BHOI-005,1,,17.075375,0,0,0,,
+Gaia-BHOI-006,1,,14.813938,0,0,0,,
+Gaia-BHOI-007,1,,15.362672,0,0,0,,
+Gaia-BHOI-008,1,,14.254832,1,0,0,3.559,19.482607
+Gaia-BHOI-009,1,,16.764965,0,0,0,,
+Gaia-BHOI-010,1,,16.439266,0,0,0,,
+Gaia-BHOI-011,1,,15.709118,0,0,0,,
+Gaia-BHOI-012,1,,12.119417,0,0,0,,
+Gaia-BHOI-013,1,,16.315306,0,0,0,,
+Gaia-BHOI-014,1,,14.286859,1,0,0,3.840,20.883879
+Gaia-BHOI-015,1,,12.870666,2,0,0,3.679,20.078934
+Gaia-BHOI-016,1,,14.336265,0,0,0,,
+Gaia-BHOI-017,1,,12.565542,0,0,0,,
+Gaia-BHOI-018,1,,14.54845,1,0,0,3.088,20.583973
+Gaia-BHOI-019,1,,16.193254,0,0,0,,
+Gaia-BHOI-020,1,,16.374437,0,0,0,,
+Gaia-BHOI-021,1,,18.299358,0,0,0,,
+Gaia-BHOI-022,1,,14.671166,0,0,0,,
+Gaia-BHOI-023,1,,16.739193,0,0,0,,
+Gaia-BHOI-024,1,,16.009138,2,0,0,2.094,19.816944
+Gaia-BHOI-025,1,,15.574909,1,1,0,1.992,20.309309
+Gaia-BHOI-026,1,,13.358222,0,0,0,,
+Gaia-BHOI-027,2,,14.215676,0,0,0,,
+Gaia-BHOI-028,3,bad bootstrap,14.970921,0,0,0,,
+Gaia-BHOI-029,3,too large scan angle signal,15.252365,0,0,0,,
+Gaia-BHOI-030,3,bad bootstrap,15.502753,0,0,0,,
+Gaia-BHOI-031,3,inconsistent with RV,13.798434,0,0,0,,
+Gaia-BHOI-032,3,bad bootstrap,16.550488,0,0,0,,
+Gaia-BHOI-033,3,inconsistent with RV,13.174335,0,0,0,,
+Gaia-BHOI-034,3,bad bootstrap,16.63694,0,0,0,,
+Gaia-BHOI-035,3,inconsistent with RV,11.719614,0,0,0,,
+Gaia-BHOI-036,3,too large scan angle signal,16.101658,0,0,0,,
+Gaia-BHOI-037,2,,11.203684,0,0,0,,
+Gaia-BHOI-038,3,bad bootstrap,14.438488,1,0,0,2.567,19.923182
+Gaia-BHOI-039,2,,12.324023,0,0,0,,
+Gaia-BHOI-040,3,eclipsing,13.05255,1,0,0,2.833,15.77402
+Gaia-BHOI-041,2,,11.596633,0,0,0,,
+Gaia-BHOI-042,2,,8.013383,0,0,0,,
+Gaia-BHOI-043,2,,12.733868,2,0,0,3.307,19.3561
+Gaia-BHOI-044,2,,13.355868,0,0,0,,
+Gaia-BHOI-045,2,,12.46856,0,0,0,,
+Gaia-BHOI-046,2,,14.777376,1,0,0,3.869,20.311106
+Gaia-BHOI-047,3,bad bootstrap,16.740747,0,0,0,,
+Gaia-BHOI-048,3,bad bootstrap,15.459235,0,0,0,,
+Gaia-BHOI-049,3,bad bootstrap,14.72078,1,0,0,3.269,20.321682
+Gaia-BHOI-050,3,bad bootstrap,14.342524,0,0,0,,
+Gaia-BHOI-051,3,bad bootstrap,16.045643,0,0,0,,
+Gaia-BHOI-052,3,inconsistent with RV,13.801219,0,0,0,,
+Gaia-BHOI-053,3,inconsistent with RV,12.693194,0,0,0,,
+Gaia-BHOI-054,3,bad bootstrap,15.6157255,0,0,0,,
+Gaia-BHOI-055,3,bad bootstrap,14.198004,0,0,0,,
+Gaia-BHOI-056,3,bad bootstrap,14.37187,0,0,0,,
+Gaia-BHOI-057,2,,12.653317,1,0,0,3.031,17.10915
+Gaia-BHOI-058,3,luminous companion,13.315591,0,0,0,,
+Gaia-BHOI-059,2,,11.574593,0,0,0,,
+Gaia-BHOI-060,3,bad bootstrap,14.576595,0,0,0,,
+Gaia-BHOI-061,3,bad bootstrap,15.612759,0,0,0,,
+Gaia-BHOI-062,3,bad bootstrap,13.713939,0,0,0,,
+Gaia-BHOI-063,3,inconsistent with RV,13.34763,0,0,0,,
+Gaia-BHOI-064,3,bad bootstrap,11.931357,0,0,0,,
+Gaia-BHOI-065,2,,10.768813,2,0,0,2.420,21.06517
+Gaia-BHOI-066,3,too large scan angle signal,8.599744,0,0,0,,
+Gaia-BHOI-067,3,bad bootstrap,10.805633,1,0,0,3.051,19.208138
+Gaia-BHOI-068,3,bad bootstrap,10.676088,0,0,0,,
+Gaia-BHOI-069,3,inconsistent with RV,14.038476,0,0,0,,
+Gaia-BHOI-070,3,bad bootstrap,17.401522,0,0,0,,
+Gaia-BHOI-071,3,inconsistent with RV,11.070214,0,0,0,,
+Gaia-BHOI-072,2,,13.313364,3,0,0,2.853,18.294262
+Gaia-BHOI-073,3,inconsistent with RV,12.84921,5,0,0,2.053,19.680496
+Gaia-BHOI-074,2,,9.526946,0,0,0,,
+Gaia-BHOI-075,2,,13.529763,2,0,0,3.555,18.521132
+Gaia-BHOI-076,3,inconsistent with RV,13.61953,0,0,0,,
+Gaia-BHOI-077,3,bad bootstrap,12.386859,0,0,0,,
+Gaia-BHOI-078,3,implausibly large eccentricity,12.894284,0,0,0,,
+Gaia-BHOI-079,3,inconsistent with RV,13.454214,1,1,0,1.561,20.311401
+Gaia-BHOI-080,3,inconsistent with RV,9.5736885,0,0,0,,
+Gaia-BHOI-081,3,no astrometric signal,12.12816,1,0,0,2.021,20.25987
+Gaia-BHOI-082,3,refuted in literature,9.571768,0,0,0,,
+Gaia-BHOI-083,3,bad bootstrap,16.50403,1,1,1,0.975,21.185703
+Gaia-BHOI-084,3,inconsistent with RV,14.173247,0,0,0,,
+Gaia-BHOI-085,2,,11.711649,4,0,0,3.516,19.917416
+Gaia-BHOI-086,3,bad bootstrap,8.197825,1,0,0,3.729,12.588891
+Gaia-BHOI-087,3,bad bootstrap,17.148792,1,1,1,0.655,20.960308
+Gaia-BHOI-088,3,bad bootstrap,14.969467,0,0,0,,
+Gaia-BHOI-089,3,bad bootstrap,15.434297,0,0,0,,
+Gaia-BHOI-090,3,bad bootstrap,15.338108,0,0,0,,
+Gaia-BHOI-091,3,bad bootstrap,14.525182,1,0,0,3.243,18.650894
+Gaia-BHOI-092,3,bad bootstrap,14.369997,0,0,0,,
+Gaia-BHOI-093,3,bad bootstrap,16.176865,0,0,0,,
+Gaia-BHOI-094,2,,11.724862,0,0,0,,
+Gaia-BHOI-095,3,no astrometric signal,10.325608,0,0,0,,
+Gaia-BHOI-096,2,,6.164039,2,0,0,2.271,15.146746
+Gaia-BHOI-097,2,,8.791502,0,0,0,,
+Gaia-BHOI-098,2,,10.143162,0,0,0,,
+Gaia-BHOI-099,2,,19.08153,0,0,0,,
+Gaia-BHOI-100,3,inconsistent with RV,12.470819,0,0,0,,
+Gaia-BHOI-101,3,bad bootstrap,14.535789,0,0,0,,
+Gaia-BHOI-102,3,bad bootstrap,14.366738,0,0,0,,
+Gaia-BHOI-103,3,bad bootstrap,13.987863,0,0,0,,
+Gaia-BHOI-104,2,,7.3494735,2,1,0,1.913,10.541547
+Gaia-BHOI-105,3,eclipsing,12.016229,0,0,0,,
+Gaia-BHOI-106,3,eclipsing,13.227514,0,0,0,,
+Gaia-BHOI-107,2,,10.400829,0,0,0,,
+Gaia-BHOI-108,2,,10.053683,2,2,0,1.024,16.740187
+Gaia-BHOI-109,2,,8.391799,0,0,0,,
+Gaia-BHOI-110,2,,11.701962,2,0,0,3.277,20.73
+Gaia-BHOI-111,2,,11.784954,1,0,0,2.593,16.139753
+Gaia-BHOI-112,3,no astrometric signal,11.247266,0,0,0,,
+Gaia-BHOI-113,3,bad bootstrap,13.469258,4,0,0,2.897,19.753006
+Gaia-BHOI-114,3,eclipsing,7.937855,0,0,0,,
+Gaia-BHOI-115,3,bad bootstrap,16.795229,1,1,0,1.376,16.214981
+Gaia-BHOI-116,3,eclipsing,8.054088,0,0,0,,
+Gaia-BHOI-117,3,bad bootstrap,14.129013,0,0,0,,
+Gaia-BHOI-118,3,bad bootstrap,13.161953,0,0,0,,
+Gaia-BHOI-119,3,inconsistent with RV,11.351316,1,0,0,3.810,17.937645
+Gaia-BHOI-120,3,inconsistent with RV,12.700406,0,0,0,,
+Gaia-BHOI-121,3,bad bootstrap,14.295111,0,0,0,,
+Gaia-BHOI-122,3,bad bootstrap,13.983818,0,0,0,,
+Gaia-BHOI-123,2,,11.058332,0,0,0,,
+Gaia-BHOI-124,3,bad bootstrap,14.80998,0,0,0,,
+Gaia-BHOI-125,3,bad bootstrap,16.595068,0,0,0,,
+Gaia-BHOI-126,2,,12.627557,28,8,0,1.253,18.77153

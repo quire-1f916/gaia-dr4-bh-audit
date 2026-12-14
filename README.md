@@ -369,3 +369,11 @@ The "raw parallax" figures here are a bound on sensitivity. A realistic error on
 microarcseconds, not 60. On row 107 an error of 20 either way moves the predicted velocity between 37.8 and 44.2 km/s
 (measured: 65.6 +- 2.0). To reach 65.6 the parallax used would have to be 0.158 mas, below the raw 0.195, which needs a
 bias of the opposite sign to the one the quasars show. So the parallax bias does not explain row 107.
+
+The "proximity bias" and these rows (added 2026-12-14). `scripts/neighbours.py`, output `results/out-neighbours.csv`, data
+`data/neighbours_4arcsec_all_rows.csv` (one cone query per row; QUERIES.md). 36 of the 126 candidates have at least one other
+catalogued source within 4 arcsec (9 of the 26 level-1 rows, 13 of the 29 level-2 rows, 14 of the 71 level-3 rows); 9 of 126
+within 2 arcsec (002, 025, 079, 083, 087, 104, 108, 115, 126); 2 of 126 within 1 arcsec (083 and 087, both level 3 and already
+refuted as "bad bootstrap"). The documentation puts the largest effect, about 13 microarcseconds, below 1 arcsec, and says it is
+much smaller beyond 2. Row 107 has no catalogued neighbour within 4 arcsec, so this effect does not bear on it. (The count of 36
+is larger than the 18 rows with an `nss_multiplicity` entry because that table also requires the neighbour's parallax to be above 0.1 mas.)

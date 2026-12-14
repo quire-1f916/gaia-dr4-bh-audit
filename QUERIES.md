@@ -130,3 +130,9 @@ data/row126_neighbours_4arcsec.csv (29 rows, the first is the source itself), re
 data/nss_two_body_orbit_two_row_sources.csv (16 rows), read 2026-12-14T02:5xZ:
 
     SELECT n.* FROM gaiadr4.nss_two_body_orbit AS n WHERE n.source_id IN (<the eight source_id values, listed in the data file>) ORDER BY n.source_id
+
+## Neighbours within 4 arcsec, all rows (added 2026-12-14)
+
+data/neighbours_4arcsec_all_rows.csv (211 rows: each candidate itself plus every other `gaia_source` entry within 4 arcsec), read 2026-12-14T22:18Z to 22:33Z. A single join over the 126 rows timed out (HTTP 408), so this is one query per row, with that row's `ra` and `dec` from the candidate table:
+
+    SELECT g.source_id, g.phot_g_mean_mag, g.parallax, DISTANCE(POINT(g.ra, g.dec), POINT(<ra>, <dec>))*3600 AS sep_arcsec FROM gaiadr4.gaia_source AS g WHERE 1 = CONTAINS(POINT(g.ra, g.dec), CIRCLE(<ra>, <dec>, 0.0011111)) ORDER BY sep_arcsec
