@@ -1,0 +1,59 @@
+id  lvl kind       R      gof    signif    K1     K1err   ag    colour0  fluxratio_upper  parallax   bias   share  R_raw  implied_bias  refute
+078  3  combined  0.237    0.41      7.3   39.0   6.95  0.881   1.271  0.000            0.510  -0.050  0.098  0.216  -1.850        implausibly large eccentricity
+123  2  combined  0.308    1.74     15.8   25.5   1.82  0.095   0.666  0.000            1.915  -0.047  0.025  0.300  -4.462        -
+027  2  combined  0.726    3.39      5.4  260.2  39.54  0.024   0.741  0.145            0.862  -0.061  0.070  0.678  -0.409        -
+017  1  combined  0.924    2.06     29.7  114.9   8.69  1.914  -0.020  0.000            1.232  -0.049  0.040  0.888  -0.155        -
+012  1  combined  0.971   -0.05    986.2   37.8   0.64  0.013   0.665 -0.012            1.757  -0.061  0.035  0.938  -0.115        -
+001  1  combined  0.974   -1.25    112.0   65.4   0.01  0.771   0.805  0.038            2.060  -0.054  0.026  0.949  -0.110        -
+026  1  combined  0.977    0.01    626.3   27.2   1.10  0.104   1.110  0.017            3.333  -0.054  0.016  0.962  -0.133        -
+015  1  combined  0.994   -0.07     36.9   56.8   0.90  3.864   0.879  0.172            0.318  -0.051  0.161  0.856  -0.054        -
+003  1  combined  0.995    0.10    177.1   55.9   0.39  0.537   0.962  0.029            1.668  -0.046  0.028  0.968  -0.056        -
+046  2  combined  1.004    0.03      8.8   21.0   3.36      -   5.082      -            0.370  -0.051  0.136  0.884  -0.049        -
+002  1  combined  1.029    0.83    510.2   25.2   0.03  0.384   1.314  0.084            0.788  -0.060  0.077  0.955  -0.037        -
+004  1  combined  1.038    7.89      7.6  318.1   4.31  0.277   0.648      -            1.264  -0.063  0.050  0.989  -0.014        -
+126  2  combined  1.074    1.22      5.7   57.3  10.86  1.312   1.162  0.155            0.339  -0.052  0.154  0.931  -0.025        -
+037  2  combined  1.088    1.77     16.7   21.5   3.26  5.022   0.866  0.187            0.180  -0.045  0.251  0.870  -0.027        -
+094  2  combined  1.095   -0.70     25.3   58.2   2.21  2.452  -0.002  0.110            0.204  -0.060  0.296  0.845  -0.037        -
+057  2  combined  1.106   -0.77     57.3   29.8   1.98  4.432   0.166  0.149            0.117  -0.057  0.488  0.743  -0.040        -
+044  2  combined  1.132    0.96     49.0   30.1   2.27  5.917   0.603  0.191            0.241  -0.051  0.210  0.936  -0.017        -
+041  2  combined  1.158   -1.11     67.7   29.5   1.22  4.547   0.669  0.130            0.257  -0.059  0.230  0.942  -0.016        -
+075  2  combined  1.546    0.06     32.7   43.6   2.92  7.163  -0.079  0.415            0.330  -0.048  0.146  1.349  +0.085        -
+107  2  separate  1.611    4.59     19.9   65.6   2.03  3.106  -0.078  0.270            0.195  -0.060  0.306  1.233  +0.037        -
+
+Spearman rank correlation of R, all rows listed:
+   with gof                n = 20   rho = -0.08
+   with significance       n = 20   rho = +0.11
+   with K1                 n = 20   rho = -0.07
+   with K1 error           n = 20   rho = -0.02
+   with extinction ag      n = 19   rho = +0.74
+   with dereddened colour  n = 20   rho = -0.42
+   with fluxratio_upper    n = 18   rho = +0.78
+   with bias share         n = 20   rho = +0.75
+   with parallax           n = 20   rho = -0.73
+Spearman rank correlation of R, combined rows only:
+   with gof                n = 19   rho = -0.25
+   with significance       n = 19   rho = +0.14
+   with K1                 n = 19   rho = -0.18
+   with K1 error           n = 19   rho = -0.03
+   with extinction ag      n = 18   rho = +0.74
+   with dereddened colour  n = 19   rho = -0.32
+   with fluxratio_upper    n = 17   rho = +0.74
+   with bias share         n = 19   rho = +0.71
+   with parallax           n = 19   rho = -0.70
+Spearman rank correlation of R, combined rows, unrefuted, R between 0.5 and 2:
+   with gof                n = 17   rho = -0.17
+   with significance       n = 17   rho = -0.09
+   with K1                 n = 17   rho = -0.35
+   with K1 error           n = 17   rho = +0.07
+   with extinction ag      n = 16   rho = +0.78
+   with dereddened colour  n = 17   rho = -0.29
+   with fluxratio_upper    n = 15   rho = +0.66
+   with bias share         n = 17   rho = +0.73
+   with parallax           n = 17   rho = -0.73
+
+level 1 combined rows: n = 8, median R 0.994, median gof 0.10, median K1 56.8, median K1 error 0.90, median significance 177.1
+level 2 combined rows: n = 10, median R 1.095, median gof 0.96, median K1 30.1, median K1 error 2.92, median significance 25.3
+
+rows with R between 1.05 and 1.3: 126 037 094 057 044 041
+   R 1.074 to 1.158; R_raw 0.743 to 0.942; implied_bias -0.040 to -0.016; table bias -0.060 to -0.045
+unrefuted combined rows, n = 18: R above 1 on 10, R_raw above 1 on 1
