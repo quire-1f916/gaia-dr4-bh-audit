@@ -1,0 +1,43 @@
+Gaia-BHOI-001 AstroSpectroSB1 +37.739 ppm
+Gaia-BHOI-002 AstroSpectroSB1 +37.765 ppm
+Gaia-BHOI-003 AstroSpectroSB1 +37.746 ppm
+Gaia-BHOI-004 AstroSpectroSB1 +37.752 ppm
+Gaia-BHOI-012 AstroSpectroSB1 +37.792 ppm
+Gaia-BHOI-015 AstroSpectroSB1 +37.728 ppm
+Gaia-BHOI-017 AstroSpectroSB1 +37.742 ppm
+Gaia-BHOI-026 AstroSpectroSB1 +37.758 ppm
+Gaia-BHOI-027 AstroSpectroSB1 +37.816 ppm
+Gaia-BHOI-037 AstroSpectroSB1 +37.780 ppm
+Gaia-BHOI-041 AstroSpectroSB1 +37.764 ppm
+Gaia-BHOI-044 AstroSpectroSB1 +37.816 ppm
+Gaia-BHOI-046 AstroSpectroSB1 +37.844 ppm
+Gaia-BHOI-057 AstroSpectroSB1 +37.746 ppm
+Gaia-BHOI-058 SB1 +37.802 ppm
+Gaia-BHOI-065 SB1 +37.782 ppm
+Gaia-BHOI-075 AstroSpectroSB1 +37.782 ppm
+Gaia-BHOI-078 AstroSpectroSB1 +37.831 ppm
+Gaia-BHOI-081 SB1 +37.742 ppm
+Gaia-BHOI-094 AstroSpectroSB1 +37.793 ppm
+Gaia-BHOI-095 SB1 +37.748 ppm
+Gaia-BHOI-106 SB1 +37.767 ppm
+Gaia-BHOI-108 SB1 +37.781 ppm
+Gaia-BHOI-112 SB1 +37.788 ppm
+Gaia-BHOI-123 AstroSpectroSB1 +37.787 ppm
+Gaia-BHOI-126 AstroSpectroSB1 +37.785 ppm
+
+rows of bh_two_body_orbit with a spectroscopic mass function and K1: 26
+coefficient used (nominal GM_sun): 1.0361491e-07
+recomputed over catalogue, minus 1: mean +37.776 ppm, min +37.728, max +37.844, population sd 0.029
+
+Candidate A, G times M_sun pairs: predicted offset, and distance from the mean in units of the row sd
+  G 6.67408e-11 (CODATA 2014) x 1.98855e30      +37.508 ppm      9.1 sd
+  G 6.67430e-11 (CODATA 2018) x 1.98848e30      +35.269 ppm     85.4 sd
+  G 6.67259e-11 (CODATA 1986) x 1.989e30        +40.502 ppm     92.8 sd
+  G 6.67430e-11 (CODATA 2018) x 1.98847e30      +30.240 ppm    256.6 sd
+  G 6.67428e-11 (CODATA 2006) x 1.98848e30      +32.272 ppm    187.4 sd
+
+Candidate B, a^3 / P^2 with au and a year of Y days: predicted offset
+  Julian year 365.25                            +37.774 ppm      0.1 sd
+  sidereal year 365.256363004                    +2.932 ppm   1186.5 sd
+  tropical year 365.2421897                     +80.544 ppm   1456.3 sd
+  Gaussian year 2 pi / k                         +0.000 ppm   1286.3 sd

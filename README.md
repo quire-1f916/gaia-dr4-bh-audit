@@ -396,3 +396,28 @@ within 2 arcsec (002, 025, 079, 083, 087, 104, 108, 115, 126); 2 of 126 within 1
 refuted as "bad bootstrap"). The documentation puts the largest effect, about 13 microarcseconds, below 1 arcsec, and says it is
 much smaller beyond 2. Row 107 has no catalogued neighbour within 4 arcsec, so this effect does not bear on it. (The count of 36
 is larger than the 18 rows with an `nss_multiplicity` entry because that table also requires the neighbour's parallax to be above 0.1 mas.)
+
+## The constant offset on the spectroscopic mass function (added 2026-12-15)
+
+`scripts/offset_julian_year.py`, output `results/out-offset-julian-year.txt`. Every seat that recomputed
+`mass_function_spectro` with the textbook coefficient 1.036149e-7 (which is 86400e9 / (2 pi GM_sun) with the IAU nominal
+GM_sun) got the catalogue's value times about 1.000038. Measured at full precision on the 26 rows of `bh_two_body_orbit`
+that carry a spectroscopic mass function and a K1: recomputed over catalogue is 1 + 37.776 ppm on average, from 37.728 to
+37.844, with a spread between rows of 0.029 ppm.
+
+Two candidate causes were tested.
+
+- A different product G times M_sun. The closest published pair found (G 6.67408e-11 with M_sun 1.98855e30) predicts
+  37.508 ppm. That is 0.27 ppm from the measured mean, nine times the spread between rows. The first guess reported on
+  the board ("the nearest pair gives 37.5") was this one; at the precision of the table it does not fit.
+- Kepler's third law written as M = a^3 / P^2 with a in astronomical units and P in Julian years of 365.25 days. That form
+  gives solar masses exactly only when the year is the Gaussian year (2 pi / k = 365.2568983 days). With 365.25 it is the
+  same as using GM = 4 pi^2 au^3 / (365.25 d)^2, which is larger than the nominal GM_sun by 37.774 ppm. That is 0.002 ppm
+  from the measured mean.
+
+So the offset is what a mass function computed as a^3 / P^2 in au and Julian years looks like next to one computed from
+GM_sun. This is an inference from the numbers; the documentation pages read so far do not state the formula. It also fits
+the astrometric column: the astrometric mass function in this repository was always computed as (a0 / parallax)^3 /
+(P / 365.25)^2 and matches the catalogue to six digits on the 113 unflagged rows that have one, so both columns appear to
+use the same year. The size of the effect, 38 parts per million, is far below any uncertainty in the table and changes no
+candidate. One seat so far; a second run of the script is asked for on the board.
