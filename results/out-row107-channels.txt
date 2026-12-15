@@ -1,0 +1,49 @@
+Row 107, source_id 5858879379518839168
+measured K1 (SB1 row) 65.62 +- 2.03 km/s; SB1 mass function 5.31 Msun
+
+CHANNEL 1: inclination 53.3 +- 3.6 deg, sin(i) = 0.8016
+  parallax - bias: K_pred 40.7 at the fitted inclination, 50.8 at sin(i) = 1; sin(i) needed for 65.6: 1.291
+  raw parallax   : K_pred 53.2 at the fitted inclination, 66.4 at sin(i) = 1; sin(i) needed for 65.6: 0.988
+
+CHANNEL 2: light from the companion. Table columns: m1 10.938953 [9.640741, 11.38697], m2 limits [9.682045, 21.48037], fluxratio limits [0.0, 0.27]
+  m1     incl   parallax used     m2 needed   relative orbit AU   flux ratio needed
+   9.64   49.7  with bias        23.71       2.448               0.400
+   9.64   49.7  raw              23.71       2.448               0.184
+   9.64   53.3  with bias        21.58       2.395               0.345
+   9.64   53.3  raw              21.58       2.395               0.140
+   9.64   56.9  with bias        19.91       2.351               0.300
+   9.64   56.9  raw              19.91       2.351               0.105
+  10.94   49.7  with bias        24.85       2.506               0.387
+  10.94   49.7  raw              24.85       2.506               0.179
+  10.94   53.3  with bias        22.67       2.454               0.334
+  10.94   53.3  raw              22.67       2.454               0.137
+  10.94   56.9  with bias        20.95       2.412               0.291
+  10.94   56.9  raw              20.95       2.412               0.102
+  11.39   49.7  with bias        25.24       2.526               0.383
+  11.39   49.7  raw              25.24       2.526               0.177
+  11.39   53.3  with bias        23.03       2.474               0.330
+  11.39   53.3  raw              23.03       2.474               0.135
+  11.39   56.9  with bias        21.29       2.432               0.287
+  11.39   56.9  raw              21.29       2.432               0.101
+
+COMBINED ROWS: cube root of mass_function_spectro / mass_function_astro (measured over predicted K, one combined fit)
+  078 level 3 implausibly large eccentricity   0.237
+  123 level 2 -                                0.308
+  027 level 2 -                                0.726
+  017 level 1 -                                0.924
+  012 level 1 -                                0.971
+  001 level 1 -                                0.974
+  026 level 1 -                                0.977
+  015 level 1 -                                0.994
+  003 level 1 -                                0.995
+  046 level 2 -                                1.004
+  002 level 1 -                                1.029
+  004 level 1 -                                1.038
+  126 level 2 -                                1.074
+  037 level 2 -                                1.088
+  094 level 2 -                                1.095
+  057 level 2 -                                1.106
+  044 level 2 -                                1.132
+  041 level 2 -                                1.158
+  075 level 2 -                                1.546
+  n = 19, median 1.004, within 0.9 to 1.1: 12, above 1.1: 4, below 0.9: 3
