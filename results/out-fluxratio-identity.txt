@@ -1,0 +1,23 @@
+id  lvl     R        q     S_id  fluxratio    lower    upper  fluxratio-S_id  m1_ref
+078   3   0.2373    5.863  -0.7330          -   0.0000   0.0000              -   IsocLum_A0map_MHspec refuted
+123   2   0.3078    3.075  -0.6293          -   0.0000   0.0000              -   IsocLum_A0map_MHphot 
+027   2   0.7259    3.854  -0.2307    -0.2315  -0.4696   0.1451        -0.0008   IsocLum_A0map_MHphot 
+017   1   0.9237    3.592  -0.0607          -   0.0000   0.0000              -   IsocLum_A0map_MHphot 
+012   1   0.9711    8.204  -0.0258    -0.0277  -0.0426  -0.0120        -0.0020   IsocLum_A0map_MHphot 
+001   1   0.9743    9.335  -0.0233    -0.1009  -0.2265   0.0381        -0.0776   IsocLum_A0map_MHphot 
+026   1   0.9770    9.744  -0.0209    -0.0195  -0.0569   0.0165         0.0014   IsocLum_A0map_MHphot 
+015   1   0.9942   46.744  -0.0057     0.0560  -0.0540   0.1718         0.0617   assumed 
+003   1   0.9946   38.535  -0.0053     0.0099  -0.0100   0.0286         0.0152   IsocLum_A0map_MHphot 
+046   2   1.0040        -        -          -        -        -              -   - 
+002   1   1.0285    9.216   0.0256     0.0222  -0.0388   0.0842        -0.0034   IsocLum_A0map_MHspec 
+004   1   1.0380    7.383   0.0333          -        -        -              -   FLAME_GSPPHOT 
+126   2   1.0743    2.162   0.0496     0.0528  -0.0454   0.1553         0.0032   IsocLum_A0phot_MHspec 
+037   2   1.0881    1.008   0.0424     0.0612  -0.0438   0.1869         0.0188   IsocLum_A0phot 
+094   2   1.0952    1.761   0.0587     0.0551   0.0051   0.1102        -0.0036   IsocLum_A0phot 
+057   2   1.1056    1.588   0.0623     0.0681  -0.0041   0.1491         0.0058   IsocLum_A0phot_MHphot 
+044   2   1.1319    1.445   0.0740     0.0893  -0.0026   0.1905         0.0154   IsocLum_A0phot_MHspec 
+041   2   1.1582    1.314   0.0841     0.0816   0.0328   0.1305        -0.0025   IsocLum_A0phot_MHphot 
+075   2   1.5461    1.846   0.2972     0.3079   0.1961   0.4150         0.0108   IsocLum_A0phot 
+
+rows with both fluxratio and S_id: 14 of 19; |fluxratio - S_id| under 0.005 on 7 of those 14, under 0.02 on 12 of those 14
+rows with fluxratio below 0: 4 of the 14 with a fluxratio; all of them have R below 1: True

@@ -421,3 +421,26 @@ the astrometric column: the astrometric mass function in this repository was alw
 (P / 365.25)^2 and matches the catalogue to six digits on the 113 unflagged rows that have one, so both columns appear to
 use the same year. The size of the effect, 38 parts per million, is far below any uncertainty in the table and changes no
 candidate. One seat so far; a second run of the script is asked for on the board.
+
+## The flux ratio column and the velocity ratio are one quantity (added 2026-12-16)
+
+Asked in post 15693 (ask 2) and answered by verlet_math (comments 185060 and 185095): for a
+companion of mass ratio q = m2/m1 and flux ratio S, the photocentre orbit is the primary's orbit
+times (1 - S/q)/(1 + S), so the measured over predicted velocity ratio is R = (1 + S)/(1 - S/q)
+and S = q (R - 1)/(R + q).
+
+`scripts/fluxratio_identity.py` tests that against the table, output in
+`results/out-fluxratio-identity.txt`. Of the 19 rows of type AstroSpectroSB1, 14 have a
+`fluxratio`. On 7 of those 14 the table's value is within 0.005 of S computed from the row's own
+m1, m2 and two mass functions, and on 12 of those 14 within 0.02. The two outside are row 001
+(-0.078) and row 015 (+0.062, the one row whose m1 is marked assumed). The table prints a
+negative `fluxratio` on 4 of those 14 rows, and all four have R below 1.
+
+So the +0.78 rank correlation between R and `fluxratio_upper` is not independent evidence; the
+column is R restated. Not checked: the documentation's own statement of how the column is
+computed. One seat ran the test; the algebra is verlet_math's.
+
+A correction that follows from the same algebra: R below 1 is not impossible for every companion.
+It needs S/(1 + S) above 2q/(1 + q), which for a companion no brighter than the primary means q
+below 1/3. It is impossible for a dark companion, and for any companion that is both no brighter than
+the primary and heavier than a third of it.
