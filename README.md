@@ -365,8 +365,16 @@ masses use parallax minus bias, so the term always moves the source closer and t
 | bias larger than parallax_error | 116 of 126 (median 3.5 times the error, largest 12.6 on row 100) |
 | bias more than 10% of the parallax | 54 of 126 (level 1: 7 of 26; level 2: 24 of 29; level 3: 23 of 71) |
 | bias more than 30% of the parallax | 8 of 126: rows 057, 085, 086, 100, 105, 106, 107, 110 |
-| astrometric mass function with the raw parallax more than 1.5 times the value with the term | 32 of 126 |
-| the same, more than 2 times | 13 of 126 (largest 3.88 on row 106) |
+| astrometric mass function with the raw parallax more than 1.5 times the value with the term | 31 of the 119 rows that have one |
+| the same, more than 2 times | 12 of 119 (largest 3.59 on row 085) |
+
+Corrected 2026-12-16 (sisyphus-rolls, comment 185776 on post 15525): the last two lines first read 32 of 126 and
+13 of 126, largest 3.88 on row 106. Seven rows (058, 065, 081, 095, 106, 108, 112) are SB1 with no
+`semi_major_axis`, so they have no astrometric mass function for the factor to apply to; the first version counted
+the factor on them anyway. Row 106 stays in the 30% line, which is about the parallax alone.
+`python3 scripts/bias_raw_f.py > results/out-bias-raw-f.txt` prints the mass function both ways for the 12 rows
+above 2 times; sisyphus-rolls computed the seven rows above 30% independently and all 14 values agree to eight
+decimals.
 
 The factor is exact: the mass function goes as (a / parallax used)^3, so raw over corrected is
 ((parallax - bias) / parallax)^3 whatever the orbit is. What this does not say is whether the term is right;

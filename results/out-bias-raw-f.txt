@@ -1,0 +1,27 @@
+rows in table: 126; with semi_major_axis: 119; without: 7
+rows without semi_major_axis (no astrometric mass function), with the factor the formula would give:
+  058 SB1              1.4820
+  065 SB1              1.3237
+  081 SB1              1.3756
+  095 SB1              1.3467
+  106 SB1              3.8825
+  108 SB1              1.4318
+  112 SB1              1.3217
+among the 119 rows with semi_major_axis: raw/corrected > 1.5 on 31, > 2 on 12
+over all 126 rows by the formula alone: > 1.5 on 32, > 2 on 13
+largest among rows with semi_major_axis: 3.5854 on row 085
+bias more than 30% of parallax, rows with semi_major_axis: 057 085 086 100 105 107 110
+bias more than 30% of parallax, rows without: 106
+row type level share f_corrected f_raw ratio table_mass_function_astro
+040 Orbital          3 -0.2825 2.43600196 5.13817700 2.10926636 2.436002
+043 Orbital          2 -0.2698 2.02396842 4.14349783 2.04721467 2.0239685
+057 AstroSpectroSB1  2 -0.4880 3.34395142 11.01676404 3.29453471 3.3439515
+072 Orbital          2 -0.2701 2.12009769 4.34408345 2.04900155 2.1200976
+085 Orbital          2 -0.5305 3.47477703 12.45859881 3.58543835 3.474777
+086 Orbital          3 -0.3971 2.03245167 5.54246879 2.72698676 2.0324516
+094 AstroSpectroSB1  2 -0.2956 3.04591769 6.62436112 2.17483261 3.0459177
+098 Orbital          2 -0.2615 2.92633765 5.87453442 2.00746979 2.9263377
+100 Orbital          3 -0.3060 3.12103272 6.95204698 2.22748289 3.1210327
+105 Orbital          3 -0.3893 4.45911011 11.95687622 2.68144897 4.4591103
+107 Orbital          2 -0.3063 2.55086598 5.68640778 2.22920680 2.550866
+110 Orbital          2 -0.3169 2.19646856 5.01579497 2.28357240 2.1964686
