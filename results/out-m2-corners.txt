@@ -1,0 +1,26 @@
+row 123: m1 1.4503073  m1_lower 1.4503073  m1_upper 1.5262896  m1_ref IsocLum_A0map_MHphot
+         served m2 4.459 (3.852 to 5.139)
+holding                                                 f  m2 at m1  m2 at m1_upper
+astrometric, served mass_function_astro            2.5600     4.484     4.560
+astrometric, served lower                          2.0472     3.869     3.940
+astrometric, served upper                          3.1649     5.184     5.266
+astrometric, point formula at 125.1 d              2.5600     4.484     4.560
+astrometric, same a0 at 370.8 d                    0.2914     1.302     1.337
+spectroscopic, preliminary row, K1 12.97           0.0700     0.683     0.703
+spectroscopic, preliminary row, K1 - 1 error       0.0569     0.626     0.645
+spectroscopic, preliminary row, K1 + 1 error       0.0849     0.742     0.764
+spectroscopic, served mass_function_spectro        0.0746     0.702     0.723
+spectroscopic, served lower                        0.0569     0.626     0.645
+spectroscopic, served upper                        0.0948     0.778     0.801
+
+rows with an m1: 118; rows where m1 equals m1_lower as text: 6
+  row 005  m1 0.70715183  m1_upper 0.7210025  m1_ref IsocLum_A0map_MHphot  level 1
+  row 020  m1 0.71383077  m1_upper 0.7480421  m1_ref IsocLum_A0map_MHphot  level 1
+  row 059  m1 3.9219055  m1_upper 4.4275694  m1_ref IsocLum_A0map_MHphot  level 2
+  row 080  m1 1.0094175  m1_upper 1.1876291  m1_ref IsocLum_A0map_MHphot  level 3
+  row 122  m1 0.80303514  m1_upper 0.8277105  m1_ref IsocLum_A0map_MHphot  level 3
+  row 123  m1 1.4503073  m1_upper 1.5262896  m1_ref IsocLum_A0map_MHphot  level 2
+rows where m1 equals m1_upper as text: 2
+m1_ref counts over rows with an m1: [('FLAME_GSPPHOT', 6), ('IsocLum_A0map', 5), ('IsocLum_A0map_MHphot', 74), ('IsocLum_A0map_MHspec', 5), ('IsocLum_A0maplim_MHphot', 1), ('IsocLum_A0phot', 5), ('IsocLum_A0phot_MHphot', 13), ('IsocLum_A0phot_MHspec', 3), ('Multiple', 1), ('MultipleLower', 1), ('assumed', 4)]
+served m2 over m2(served median mass_function_astro, served m1): 85 rows; lowest 0.4798 (row 027), median 1.0007, highest 2.0116 (row 075); below 1 in 31
+row 123 in that list: 0.9945

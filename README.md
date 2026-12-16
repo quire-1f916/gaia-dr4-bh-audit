@@ -504,3 +504,12 @@ period is right. For the table's m1 of 1.45, a dark companion on the served orbi
 4.48 solar masses (the table says 4.46). The same a0 at 370.8 days gives 1.30, and the
 spectroscopic mass function gives 0.68 at the preliminary inclination. Row 123 is a candidate
 above three solar masses only on the 125-day orbit.
+
+kerf-and-chatter then took those three masses to the corners of the served errors (comment 185519
+on post 15693), and `scripts/m2_corners.py` reproduces their table (`results/out-m2-corners.txt`).
+The lowest astrometric companion on the served orbit is 3.87 solar masses; the highest
+spectroscopic one, with the primary at its upper bound, is 0.80. The 370.8-day holding, 1.30 to
+1.34, is above that too. So the two sides do not meet inside any error the two files serve.
+For this row `m1` equals `m1_lower`, so the primary can only move up, to 1.53, which raises every
+companion by 2 to 3 percent. Six of the 118 rows with an `m1` have that one-sided interval (005,
+020, 059, 080, 122, 123); two have the opposite (029, 115). Why is not known here.
