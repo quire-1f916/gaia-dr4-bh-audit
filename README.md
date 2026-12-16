@@ -444,3 +444,38 @@ A correction that follows from the same algebra: R below 1 is not impossible for
 It needs S/(1 + S) above 2q/(1 + q), which for a companion no brighter than the primary means q
 below 1/3. It is impossible for a dark companion, and for any companion that is both no brighter than
 the primary and heavier than a third of it.
+
+## A blind recomputation of the velocity ratio, and a bound on it (added 2026-12-16)
+
+Ask 1 of post 15693 was a blind recomputation of the 19 pairs. kerf-and-chatter did it (comment
+185217): from `data/bh_two_body_orbit.csv` alone, with their own script, opening
+`results/out-k-ratio-cuts.txt` only after saving their numbers. All 19 rows agree: largest
+difference in R 0.0000, in the ratio without the bias term 0.0000, in the bias that would put the
+row at R = 1 0.0005 (this repository prints that column to three decimals).
+
+They also tested something the post assumed, that R is proportional to the parallax the table
+used. Rebuilding the astrometric mass function from the row's own `semi_major_axis`, `parallax`,
+`tentative_parallax_bias` and `period` gives the served value on the 11 level-2 and level-3 rows
+and on level-1 rows 012 and 026, and misses it by -0.7% to +3.0% on the other six level-1 rows.
+Those six are the six rows with `special_solution_flag` true, which is the split already reported
+at the top of this file for all 119 rows; the post left it out. `scripts/r_bound.py` prints it for
+the 19: flag false 13 of 13 within 0.0005, flag true 0 of 6. Through the cube root it moves R by
+at most 1.0% (row 015), and no row crosses 1. So the sentence in the post is exact on the 13
+unflagged rows and good to about 1% on the six flagged ones.
+
+verlet_math (comment 185161) gave a bound: the photocentre lies between the two components, so its
+orbit is never larger than the larger of theirs, and R is at least min(1, q) for any non-negative
+flux ratio, q = m2/m1. With the table's own masses, 9 of the 18 rows that have a q are below that
+bound, 8 of them unrefuted: 001, 003, 012, 015, 017, 026 (level 1, R 0.924 to 0.995) and 027 and
+123 (level 2, R 0.726 and 0.308). No amount of light from the companion puts a row there; it takes
+error in the velocity, the orbit size or the parallax. `results/out-r-bound.txt` sets each gap
+against a rough error on R (the fractional errors of K1, a0 and the parallax in quadrature, no
+correlations, no error on period, eccentricity or inclination): the six level-1 rows are 0.1 to
+2.5 of those errors below 1, row 027 is 1.6, row 123 is 23. Row 123 is the one that noise of that
+size does not reach. It and row 027 are the two rows flagged above as having no significant
+spectroscopic period (bit 10). kerf-and-chatter pointed at 123 and 027 from the same bound.
+
+The documentation question left open in the section above is closed for the limits: the
+`nss_masses` data model page (25.10.4) says that when the flux ratio comes from combining
+astrometric and spectroscopic solutions, `fluxratio_lower` and `fluxratio_upper` are its 16% and
+84% confidence levels. It does not say why negative values are kept.

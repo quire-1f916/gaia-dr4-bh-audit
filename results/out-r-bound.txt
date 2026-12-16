@@ -1,0 +1,23 @@
+row lvl flag   f_point/f_served  R      q      bound  below  rough_err  (bound-R)/err  refute
+001  1   true   0.9991            0.974  9.34   1.00   yes    0.010      2.5            -
+002  1   true   1.0077            1.029  9.22   1.00   no     0.009      -              -
+003  1   true   1.0156            0.995  38.54  1.00   yes    0.011      0.5            -
+004  1   true   0.9930            1.038  7.38   1.00   no     0.138      -              -
+012  1   false  1.0000            0.971  8.20   1.00   yes    0.017      1.7            -
+015  1   true   1.0300            0.994  46.74  1.00   yes    0.053      0.1            -
+017  1   true   1.0194            0.924  3.59   1.00   yes    0.077      1.0            -
+026  1   false  1.0000            0.977  9.74   1.00   yes    0.040      0.6            -
+027  2   false  1.0000            0.726  3.85   1.00   yes    0.175      1.6            -
+037  2   false  1.0000            1.088  1.01   1.00   no     0.193      -              -
+041  2   false  1.0000            1.158  1.31   1.00   no     0.061      -              -
+044  2   false  1.0000            1.132  1.44   1.00   no     0.104      -              -
+046  2   false  1.0000            1.004  -      -      -      0.213      -              -
+057  2   false  1.0000            1.106  1.59   1.00   no     0.088      -              -
+075  2   false  1.0000            1.546  1.85   1.00   no     0.144      -              -
+078  3   false  1.0000            0.237  5.86   1.00   yes    0.056      13.7           implausibly large eccentricity
+094  2   false  1.0000            1.095  1.76   1.00   no     0.067      -              -
+123  2   false  1.0000            0.308  3.07   1.00   yes    0.030      23.3           -
+126  2   false  1.0000            1.074  2.16   1.00   no     0.279      -              -
+
+point formula within 5e-4 of the served value: flag false 13 of 13, flag true 0 of 6
+rows with a table q below the bound min(1, q): 9 (001 003 012 015 017 026 027 078 123); unrefuted: 8
