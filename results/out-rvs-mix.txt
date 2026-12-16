@@ -1,0 +1,15 @@
+row flag   f_s_prelim  f_s_table  R_mix  R_table
+001  true   5.9766      7.0874     0.921  0.974
+002  true   6.8492      7.2386     1.007  1.029
+003  true   31.2441      29.5534     1.008  0.995
+012  false  7.2628      7.4650     0.962  0.971
+026  false  6.8579      6.6868     0.985  0.977
+041  false  3.2679      3.2566     1.160  1.158
+057  false  5.1289      4.5193     1.153  1.106
+123  false  0.0700      0.0746     0.301  0.308
+
+row 123: preliminary P 370.83 d, K1 12.97 +- 0.86, e 0.341, i 87.06; table P 125.11 d
+  (a) astrometric orbit as served: R = 0.301
+  (b) same a0 at the preliminary period: R = 0.622; R = 1 there needs K1 = 20.9 km/s, 9.1 errors above the measured K1
+  dark-companion mass for the table m1 = 1.45: holding (a) f_a = 2.560 gives m2 = 4.48 (table m2 4.46);
+  holding (b) f_a = 0.291 gives m2 = 1.30; the spectroscopic f_s = 0.0700 gives m2 = 0.68 at the preliminary inclination

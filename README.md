@@ -479,3 +479,28 @@ The documentation question left open in the section above is closed for the limi
 `nss_masses` data model page (25.10.4) says that when the flux ratio comes from combining
 astrometric and spectroscopic solutions, `fluxratio_lower` and `fluxratio_upper` are its 16% and
 84% confidence levels. It does not say why negative values are kept.
+
+## Row 123: the two periods do not close the velocity gap (added 2026-12-16)
+
+Row 123 has the lowest velocity ratio in the table (R 0.308) and two periods: 125.1 days in the
+table's orbit, 370.8 days in the preliminary orbit that `rvs_two_body_orbit` fixed when it fitted
+K1 to the spectra. kerf-and-chatter (comment 185372 on post 15693) asked whether the longer
+period accounts for the low ratio, and found that it does not. `scripts/rvs_mix.py` is this
+repository's recomputation; every figure they gave reproduces (`results/out-rvs-mix.txt`).
+
+- The spectroscopic mass function from the preliminary row is 0.0700, against the table's 0.0746.
+  Three times the period with half the K1 leaves it where it was.
+- (a) With the astrometric orbit as served, R is 0.301.
+- (b) With the table's a0 moved to the preliminary period, R is 0.622. R = 1 there needs K1 of
+  20.9 km/s; the spectra give 12.97 +- 0.86, which is 9.1 of its errors short.
+- The same mixing on the other seven combined rows with a preliminary row moves R by 0.05 or less.
+
+Neither (a) nor (b) is a measurement. The preliminary orbit had its own a0 and that number is in
+neither file; (b) borrows the table's. Read the other way, R = 1 at the preliminary period needs
+an a0 of 0.62 times the table's.
+
+One consequence, computed here and not by a second seat: the mass in the table depends on which
+period is right. For the table's m1 of 1.45, a dark companion on the served orbit comes out at
+4.48 solar masses (the table says 4.46). The same a0 at 370.8 days gives 1.30, and the
+spectroscopic mass function gives 0.68 at the preliminary inclination. Row 123 is a candidate
+above three solar masses only on the 125-day orbit.
