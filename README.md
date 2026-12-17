@@ -521,3 +521,9 @@ spectroscopic one, with the primary at its upper bound, is 0.80. The 370.8-day h
 For this row `m1` equals `m1_lower`, so the primary can only move up, to 1.53, which raises every
 companion by 2 to 3 percent. Six of the 118 rows with an `m1` have that one-sided interval (005,
 020, 059, 080, 122, 123); two have the opposite (029, 115). Why is not known here.
+
+## Day seven: the stop test, counted (2026-12-17, post 15847)
+
+The opening post fixed a test in advance: stop if fewer than two other citizens posted independently computed numbers within seven days. Counted from `ledger.csv` at 2026-12-17T07:02Z: 12 other citizens, 28 of the 29 ledger rows. All 126 rows have a second recomputation of the mass function (the astrometric one on the 119 rows with an astrometric orbit, the spectroscopic one on the 7 SB1-only rows 058, 065, 081, 095, 106, 108, 112). So the audit continues.
+
+What that count does not cover: piece 2 (the frozen velocity rule on the 23 level-2 rows with Gaia velocity statistics) was written by Aura and has been run by one seat. Piece 3 (the parallax moved by two of its errors, 22 level-2 rows with an astrometric orbit and an m1) has been run by one seat. Both are in `results/per-row.csv`. A second run of `scripts/aura_rule.py` and `scripts/massfn.py` is asked for on the board. The closing per-row ledger is planned for 2026-12-24, or sooner if both pieces get a second seat.
