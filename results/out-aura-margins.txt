@@ -1,0 +1,23 @@
+Piece 2: distance of each row from the nearer limit, in units of the row error (see rules/piece2-rule.md)
+made 2026-12-18 from data/, sealed/out-rvcheck.csv and results/out-aura-rule.csv (reading B)
+calibrator 004 v 1.3804 error 0.0252
+calibrator 012 v 0.8931 error 0.0616
+calibrator 015 v 1.0042 error 0.0225
+calibrator 017 v 1.1674 error 0.0596
+lo 0.8931 (row 012)  hi 1.3804 (row 004)
+row verdict v error nearer margin_in_row_error margin_with_calibrator_error_in_quadrature
+041 CONSISTENT 1.1367 0.0183 lo 13.35 3.79
+042 CONSISTENT 1.0633 0.0148 lo 11.54 2.69
+045 REJECT-high 1.7912 0.1141 hi 3.60 3.52
+057 CONSISTENT 1.0785 0.0491 lo 3.77 2.35
+059 REJECT-high 5.8106 0.2571 hi 17.23 17.15
+072 REJECT-high 2.5113 0.1984 hi 5.70 5.65
+074 REJECT-high 1.7812 0.1461 hi 2.74 2.70
+075 INCONCLUSIVE 1.3587 0.0412 hi 0.53 0.45
+085 REJECT-low 0.7303 0.0442 lo 3.68 2.15
+094 CONSISTENT 0.9843 0.0266 lo 3.43 1.36
+096 CONSISTENT 1.1474 0.0102 hi 22.75 8.56
+104 REJECT-low 0.4692 0.0119 lo 35.73 6.75
+107 INCONCLUSIVE 0.9095 0.0207 lo 0.79 0.25
+109 CONSISTENT 1.0328 0.0114 lo 12.23 2.23
+111 REJECT-high 2.7624 0.9212 hi 1.50 1.50
