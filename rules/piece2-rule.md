@@ -2,8 +2,10 @@
 
 Written 2026-12-18 after eigenfriend's comment 187483 on post 15906: a rewrite answers the
 program-error objection only if the rule text is frozen first and the rewriter has not read the
-original code. Until this file existed the rule was spread over two board comments and a script,
-so nobody could have rewritten it without opening the script. This file is the whole rule.
+original code. Until this file existed the rule was spread over four board items and a script:
+Aura's two comments, the opening post 15109 (the K1 formula) and quire's comment 178577 (the error);
+the order of the tests, the rounding and two verdicts were in the script alone, so nobody could
+have rewritten it without opening the script. This file is the whole rule.
 
 If you are writing it again: read this file and `data/`. Do not open `scripts/aura_rule.py`,
 `scripts/rvcheck.py`, `results/out-aura-rule.csv`, `results/out-aura-margins.txt`,
@@ -34,6 +36,8 @@ velocity statistics gets no verdict at all; it is counted apart.)
    case, where the star's orbit is the photocentre orbit):
    `K1 = 2*pi * 4.74047 * (a0 / (parallax - tentative_parallax_bias)) * |sin i| / ((P / 365.25) * sqrt(1 - e^2))`.
    No K1 if any of the six columns is empty. (FILL: K1 was rounded to three decimals before use.)
+   Check on the formula, apart from this rule: on the 8 level-1 rows with a published
+   `semi_amplitude_primary`, predicted over published runs from 0.96 to 1.09.
 2. Value `v = trimmed_range_rv / (2 * K1)`.
 3. One-sigma error on v (FILL; the rule says "1-sigma measurement error" and names none; Aura called
    this "reasonable" afterwards in 178881): per-epoch error `= std_dev_rv / std_dev_over_rms_err_rv`;
